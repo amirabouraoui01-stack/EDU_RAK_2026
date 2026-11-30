@@ -1,5 +1,11 @@
 # État publié — 27 octobre 2026
 
+## 2026-11-30 — Zone antenne 36 × 20 mm
+
+- Sauvegarde avant modification ; cuivre élargi à 33,5 × 18,5 mm, contacts RF et GND conservés.
+- Nouveau modèle CST 40 × 60 × 1,6 mm généré ; accord RF non encore simulé.
+- DRC et parité schéma/PCB : aucune violation ni connexion manquante ; vues et STEP actualisés.
+
 ## 2026-10-28 — PCB quatre couches routé
 
 - Sauvegarde du projet avant reprise dans `archives/2026-10-28_avant_reprise_40x60.zip`.

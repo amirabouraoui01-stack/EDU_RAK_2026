@@ -6,10 +6,10 @@
   ],
   "epaisseur_reference": "DorianDIANA/EDU_RAK_2026 : project_v1.kicad_pcb, 1.6 mm FR4",
   "antenne_mm": [
-    30,
+    36,
     20
   ],
-  "fraction_aire_antenne": 0.25,
+  "fraction_aire_antenne": 0.3,
   "empreintes": 47,
   "segments": 427,
   "vias": 55,
@@ -220,7 +220,7 @@
       "y_fin_mm": "77.5354"
     }
   ],
-  "reserve_RF": "Accord a revalider sur PCB 40x60 mm/1.6 mm et boitier. Le modele CST historique est 30x60 mm/0.8 mm. Largeur/impedance RF non validees par le DRC.",
+  "reserve_RF": "Variante elargie non accordee ; refaire S11 et farfield. Le modele CST est simplifie et ne remplace pas une simulation avec empilage quatre couches et boitier.",
   "DRC": {
     "violations": 0,
     "connexions_manquantes": 0,
@@ -232,5 +232,15 @@
   },
   "largeur_min_mm": 0.15,
   "pistes_sur_nets_NC": [],
-  "sha256_PCB": "182f6d989c400c8cecce713da96a6e39e360ac064b66508df388f7b67a844ed6"
+  "sha256_PCB": "0f40545f8b706c46ced0654a1cae027c795fa012b7ceaa0211d1c0f2b9d6a60a",
+  "cuivre_antenne_mm": [
+    33.5,
+    18.5
+  ],
+  "marges_zone_mm": {
+    "gauche": 2,
+    "droite": 2
+  },
+  "CST_courant": "veilleporte_868_36x20_1p6.cst",
+  "CST_simulation": "Non executee : geometrie uniquement"
 }
