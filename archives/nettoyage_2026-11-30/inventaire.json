@@ -317,10 +317,6 @@
       "archive": "archives\\nettoyage_2026-11-30\\anciens_fichiers_KiCad\\veilleporte_v2_2couches.kicad_prl"
     }
   ],
-  "non_deplaces": [
-    {
-      "origine": "VeillePorte\\cst\\antenna",
-      "raison": "[WinError 5] Accès refusé: 'C:\\\\Users\\\\amira\\\\Desktop\\\\projet_kicad\\\\EDU_RAK_2026\\\\VeillePorte\\\\cst\\\\antenna' -> 'C:\\\\Users\\\\amira\\\\Desktop\\\\projet_kicad\\\\EDU_RAK_2026\\\\archives\\\\nettoyage_2026-11-30\\\\anciens_essais_CST\\\\antenna'"
-    }
-  ]
+  "non_deplaces": [],
+  "note_finale": "Les dossiers CST autrefois verrouillés sont désormais dans archives/reference_antenne_30x20/ après fermeture de CST."
 }
