@@ -9809,7 +9809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "VeillePorte_Antennes:IFA_868_CST_30x20_PisteFine"
+		(property "Footprint" "VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine"
 			(at 527.05 35.56 0)
 			(hide yes)
 			(show_name no)

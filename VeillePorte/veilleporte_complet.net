@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\amira\\Desktop\\projet_kicad\\EDU_RAK_2026\\VeillePorte\\veilleporte_complet.kicad_sch")
-		(date "2026-10-28T16:32:49")
+		(date "2026-11-30T11:25:16")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -16,7 +16,7 @@
 				(source "veilleporte_complet.kicad_sch")
 				(comment
 					(number "1")
-					(value "Module Pololu 3692 externe ; supercapacite 4 V ; PCB a realiser")
+					(value "Module Pololu 3692 externe ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
 				)
 				(comment
 					(number "2")
@@ -57,10 +57,10 @@
 		(comp
 			(ref "AE1")
 			(value "Antenne IFA imprimée 868 MHz")
-			(footprint "VeillePorte_Antennes:IFA_868_CST_30x20_PisteFine")
+			(footprint "VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine")
 			(fields
 				(field
-					(name "Footprint") "VeillePorte_Antennes:IFA_868_CST_30x20_PisteFine")
+					(name "Footprint") "VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine")
 				(field
 					(name "Datasheet")
 				)

@@ -26,7 +26,7 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 - PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; plan GND sur In2.Cu, 19 vias GND et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
-- Antenne : géométrie CST conservée, zone 30 × 20 mm. Accord à 868 MHz à revalider sur le PCB de 1,6 mm et dans le boîtier ; le résultat CST historique ne valide pas cette nouvelle carte.
+- Antenne : géométrie élargie à simuler, zone 36 × 20 mm. Accord à 868 MHz à revalider sur le PCB de 1,6 mm et dans le boîtier ; le résultat CST historique ne valide pas cette nouvelle carte.
 - Firmware, mesures d’autonomie et essais radio sur prototype : à réaliser.
 
 La carte routée de l’ancienne version accéléromètre n’est pas une carte VeillePorte et n’est plus présentée comme version courante. Aucun prototype n’a été validé sur banc.

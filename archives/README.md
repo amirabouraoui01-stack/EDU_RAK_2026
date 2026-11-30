@@ -5,3 +5,5 @@
 `v2_2couches_ancien_drc.json` conserve le rapport du brouillon deux couches. Cette ancienne version reste non validée.
 
 Le projet actif à ouvrir est `../VeillePorte/veilleporte_complet.kicad_pro`.
+
+`2026-11-30_avant_antenne_36x20.zip` conserve les fichiers de conception et le modèle CST avant élargissement.
