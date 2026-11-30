@@ -33,3 +33,7 @@ R12, C6 et L1 gardent leurs empreintes **0603**. R12 vaut 0 Ω ; C6/L1 restent n
 - [Schéma PDF A2](veilleporte_complet.pdf) · [Netlist](veilleporte_complet.net)
 
 **Validation RF restante :** le DRC valide les règles géométriques et les connexions, pas l’accord de l’antenne ni l’impédance de la ligne RF. Le CST historique utilisait une carte 30 × 60 mm de 0,8 mm ; le PCB courant est 40 × 60 mm de 1,6 mm. L’empilage réel, l’accord à 868 MHz, le panneau solaire et le boîtier doivent être repris dans la simulation et contrôlés sur prototype avant fabrication en série. Aucun fichier Gerber n’est présenté comme prêt à fabriquer.
+
+## Anciennes versions et fichiers à ouvrir
+
+Projet courant : `veilleporte_complet.kicad_pro`. Modèle CST courant : `cst/veilleporte_868_piste_basse.cst`, avec son dossier de résultats du même nom. Les anciens essais sont conservés dans `../archives/nettoyage_2026-11-30/` ; les vues actuelles restent dans `exports/`. Les dossiers `footprints/`, `3dmodels/` et les tables de bibliothèques sont indispensables.
