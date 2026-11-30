@@ -1,0 +1,65 @@
+{
+  "deplaces": [
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse.cst",
+      "archive": "archives\\reference_antenne_30x20\\veilleporte_868_piste_basse.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse.bas",
+      "archive": "archives\\reference_antenne_30x20\\veilleporte_868_piste_basse.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse.png",
+      "archive": "archives\\reference_antenne_30x20\\veilleporte_868_piste_basse.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse.vba.txt",
+      "archive": "archives\\reference_antenne_30x20\\veilleporte_868_piste_basse.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\s11_veilleporte_868_piste_basse.txt",
+      "archive": "archives\\reference_antenne_30x20\\s11_veilleporte_868_piste_basse.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\synthese_piste_fine.json",
+      "archive": "archives\\reference_antenne_30x20\\synthese_piste_fine.json"
+    },
+    {
+      "origine": "VeillePorte\\cst\\creer_variante.py",
+      "archive": "archives\\reference_antenne_30x20\\creer_variante.py"
+    },
+    {
+      "origine": "VeillePorte\\cst\\geometrie_ifa.vba.txt",
+      "archive": "archives\\reference_antenne_30x20\\geometrie_ifa.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\implantation_proposee.svg",
+      "archive": "archives\\reference_antenne_30x20\\implantation_proposee.svg"
+    },
+    {
+      "origine": "VeillePorte\\footprints\\VeillePorte_Antennes.pretty\\IFA_868_CST_30x20_PisteFine.kicad_mod",
+      "archive": "archives\\reference_antenne_30x20\\IFA_868_CST_30x20_PisteFine.kicad_mod"
+    },
+    {
+      "origine": "tools\\build_antenna_footprint.py",
+      "archive": "archives\\reference_antenne_30x20\\outils_historiques\\build_antenna_footprint.py"
+    },
+    {
+      "origine": "tools\\assign_antenna_footprint.py",
+      "archive": "archives\\reference_antenne_30x20\\outils_historiques\\assign_antenna_footprint.py"
+    },
+    {
+      "origine": "tools\\verifier_schema_complet.py",
+      "archive": "archives\\reference_antenne_30x20\\outils_historiques\\verifier_schema_complet.py"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse",
+      "archive": "archives\\reference_antenne_30x20\\veilleporte_868_piste_basse"
+    },
+    {
+      "origine": "VeillePorte/cst/antenna",
+      "archive": "archives\\reference_antenne_30x20\\antenna"
+    }
+  ],
+  "verrouilles": []
+}

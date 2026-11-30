@@ -1,8 +1,8 @@
-"""Vérifie le seul modèle CST conservé pour l’antenne IFA 868 MHz."""
+"""Vérifie la référence historique CST pour l’antenne IFA 868 MHz."""
 from pathlib import Path
 import json,hashlib
 
-P=Path(__file__).resolve().parents[1]/'VeillePorte/cst'
+P=Path(__file__).resolve().parents[1]/'archives/reference_antenne_30x20'
 d=json.loads((P/'synthese_piste_fine.json').read_text(encoding='utf-8'))
 assert hashlib.sha256((P/d['modele']).read_bytes()).hexdigest()==d['sha256_cst']
 data=(P/d['export']).read_bytes()
@@ -20,4 +20,4 @@ assert d['cellules']<=100000 and d['critere_energie_atteint']
 geometry=(P/d['geometrie']).read_text(encoding='utf-8')
 assert 'Terminal_cap' not in geometry and all(name in geometry for name in ['Retour_1','Retour_2','Retour_3'])
 assert d['ancienne_plaque_supprimee'] and d['largeur_retour_mm']==.5
-print('Modèle CST retenu, S11, géométrie et empreintes des exports cohérents.')
+print('Référence CST historique, S11, géométrie et empreintes des exports cohérents.')
