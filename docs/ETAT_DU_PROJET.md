@@ -17,7 +17,7 @@
 
 L’antenne simplifiée atteint un S11 simulé d’environ −12,01 dB à 868 MHz avec 82 620 cellules. Cela ne démontre ni un gain ni un rendement suffisant. Le diagramme farfield reste à exporter depuis CST.
 
-Les trois avertissements ERC connus portent sur les symboles BQ25570 et RAK3172 différents des copies en bibliothèque, et les labels locaux/globaux de même nom. Aucun n’est masqué. Voir le [rapport ERC](../VeillePorte/erc_complet.json) et le [rapport de vérification](verification_schema_complet.json).
+Les trois avertissements ERC connus portent sur les symboles BQ25570 et RAK3172 différents des copies en bibliothèque, et les labels locaux/globaux de même nom. Aucun n’est masqué. Voir le [rapport ERC](../VeillePorte/erc_complet.json) et le [rapport de vérification](../VeillePorte/exports/verification_pcb.json).
 
 
 
