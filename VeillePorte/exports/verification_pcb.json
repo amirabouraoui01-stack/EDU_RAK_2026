@@ -220,7 +220,7 @@
       "y_fin_mm": "77.5354"
     }
   ],
-  "reserve_RF": "Variante elargie non accordee ; refaire S11 et farfield. Le modele CST est simplifie et ne remplace pas une simulation avec empilage quatre couches et boitier.",
+  "reserve_RF": "Accord valide dans le modele CST simplifie ; empilage quatre couches, ligne RF, boitier et prototype a valider.",
   "DRC": {
     "violations": 0,
     "connexions_manquantes": 0,
@@ -232,15 +232,30 @@
   },
   "largeur_min_mm": 0.15,
   "pistes_sur_nets_NC": [],
-  "sha256_PCB": "0f40545f8b706c46ced0654a1cae027c795fa012b7ceaa0211d1c0f2b9d6a60a",
+  "sha256_PCB": "7f8dbc24d1527fa0b0e6b524757e989d3a9ffe2475e96cec9a2f39b5e7e4fe8c",
   "cuivre_antenne_mm": [
-    33.5,
+    32.5,
     18.5
   ],
   "marges_zone_mm": {
     "gauche": 2,
     "droite": 2
   },
-  "CST_courant": "veilleporte_868_36x20_1p6.cst",
-  "CST_simulation": "Non executee : geometrie uniquement"
+  "CST_courant": "veilleporte_868_36x20_accord868.cst",
+  "CST_simulation": "Essai07 calcule, maillage fin de 98658 cellules",
+  "mesures_RF_CST": {
+    "S11_868_dB": -32.29133601189496,
+    "frequence_creux_MHz": 867.763996124268,
+    "S11_creux_dB": -32.71286980477736,
+    "impedance_868_ohms": [
+      48.117953491533314,
+      1.4626550253148798
+    ],
+    "directivite_max_echantillonnee_dBi": 1.944,
+    "direction_max_deg": {
+      "theta": 170.0,
+      "phi": 345.0
+    },
+    "reserve": "Modèle CST simplifié ; la directivité ne mesure pas le gain réalisé ni la portée de la carte assemblée."
+  }
 }

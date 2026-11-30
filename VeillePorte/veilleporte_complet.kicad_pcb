@@ -2530,16 +2530,16 @@
 			)
 		)
 	)
-	(footprint "VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine"
+	(footprint "VeillePorte_Antennes:IFA_868_CST_36x20_Accord868"
 		(layer "F.Cu")
 		(uuid "b2f69cbc-92f4-407a-9897-d01433c021ed")
 		(at 145 47.5)
-		(descr "Antenne IFA 868 MHz : variante elargie 36x20, accord 868 MHz a revalider ; RF=1 GND=2, court-circuit DC intentionnel")
+		(descr "Antenne IFA 868 MHz : geometrie accordee dans CST simplifie ; PCB reel a valider ; RF=1 GND=2, court-circuit DC intentionnel")
 		(tags "antenna IFA 868MHz CST VeillePorte")
 		(property "Reference" "AE1"
 			(at 10 -22 0)
 			(layer "F.SilkS")
-			(uuid "7f645b77-d0d2-479b-b769-176d87ee0fe3")
+			(uuid "8d208eb2-0059-4134-bb56-960cea4b2012")
 			(effects
 				(font
 					(size 1 1)
@@ -2549,7 +2549,7 @@
 		(property "Value" "Antenne IFA imprimée 868 MHz"
 			(at 10 -23.5 0)
 			(layer "F.Fab")
-			(uuid "f3123d12-e147-4a8f-842c-ad77b337fad2")
+			(uuid "10d6ff12-3870-45e7-8c67-fd5b185f095d")
 			(effects
 				(font
 					(size 1 1)
@@ -2560,7 +2560,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd6267d4-eef4-4f13-8aba-b638f9b0d3c1")
+			(uuid "94f41e9d-99d3-45f7-b311-a9908f94e8ac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2571,7 +2571,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "95c02c5f-00fe-429a-9071-ce07ee02b3e4")
+			(uuid "09be8d51-9932-4a5b-aaf6-b5da3f0d6b9e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2591,7 +2591,7 @@
 			)
 			(fill no)
 			(layer "Dwgs.User")
-			(uuid "ef311ea4-b7d0-4042-93d5-cf321cea00f7")
+			(uuid "32ac9421-7594-4662-9975-935deae1444b")
 		)
 		(fp_rect
 			(start -7.25 -19.75)
@@ -2602,7 +2602,7 @@
 			)
 			(fill no)
 			(layer "B.CrtYd")
-			(uuid "5cd6ff80-aed3-4ef9-b2d3-214b7f5dac8d")
+			(uuid "d276a9ed-b28e-40e4-92dc-7d5acaab61b7")
 		)
 		(fp_rect
 			(start -7.25 -19.75)
@@ -2613,7 +2613,7 @@
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1971ecd5-bbe0-4298-afdd-a13cb872f599")
+			(uuid "7ebd80c5-2574-4e14-ae27-0d9d6e99ef09")
 		)
 		(fp_rect
 			(start -7 -19.5)
@@ -2624,12 +2624,12 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "9ec96e09-4a45-46c1-a6ce-02a3c0be5557")
+			(uuid "3746428d-d502-499b-8bfd-30bb58e810cd")
 		)
 		(fp_text user "GND 2"
 			(at -4 2.5 0)
 			(layer "F.Fab")
-			(uuid "bfee7e21-d27d-489e-86a0-f29daa2e5408")
+			(uuid "e655f309-9f5f-4c94-a671-9b53dfc8bb8d")
 			(effects
 				(font
 					(size 0.7 0.7)
@@ -2639,7 +2639,7 @@
 		(fp_text user "RF 1"
 			(at 0 2.5 0)
 			(layer "F.Fab")
-			(uuid "4af02722-d55e-4b68-b9ca-668493b6b0aa")
+			(uuid "025c66ea-b001-4432-b0ea-0313a8b31c44")
 			(effects
 				(font
 					(size 0.7 0.7)
@@ -2649,7 +2649,7 @@
 		(fp_text user "ZONE ANTENNE : PAS DE CUIVRE SOUS LES PISTES"
 			(at 9 -20.8 0)
 			(layer "F.Fab")
-			(uuid "bf57918b-583f-42ce-8a55-b8fc0116c8b6")
+			(uuid "feb63665-331b-4b0e-a363-dfc1865ba920")
 			(effects
 				(font
 					(size 0.65 0.65)
@@ -2689,21 +2689,21 @@
 				)
 				(gr_poly
 					(pts
-						(xy -4.5 -6.99) (xy 28 -6.99) (xy 28 -7.99) (xy -4.5 -7.99)
+						(xy 6.355 -6.99) (xy 28 -6.99) (xy 28 -7.99) (xy 6.355 -7.99)
 					)
 					(width 0)
 					(fill yes)
 				)
 				(gr_poly
 					(pts
-						(xy -4.5 -6.99) (xy -3.5 -6.99) (xy -3.5 -12.99) (xy -4.5 -12.99)
+						(xy 6.355 -6.99) (xy 7.355 -6.99) (xy 7.355 -12.99) (xy 6.355 -12.99)
 					)
 					(width 0)
 					(fill yes)
 				)
 				(gr_poly
 					(pts
-						(xy -4.5 -11.99) (xy 28 -11.99) (xy 28 -12.99) (xy -4.5 -12.99)
+						(xy 6.355 -11.99) (xy 28 -11.99) (xy 28 -12.99) (xy 6.355 -12.99)
 					)
 					(width 0)
 					(fill yes)
@@ -2717,7 +2717,7 @@
 				)
 				(gr_poly
 					(pts
-						(xy -4.5 -16.99) (xy 28 -16.99) (xy 28 -17.99) (xy -4.5 -17.99)
+						(xy 6.355 -16.99) (xy 28 -16.99) (xy 28 -17.99) (xy 6.355 -17.99)
 					)
 					(width 0)
 					(fill yes)
@@ -2738,45 +2738,45 @@
 				)
 				(gr_poly
 					(pts
-						(xy -5.5 -17.24) (xy -3.75 -17.24) (xy -3.75 -17.74) (xy -5.5 -17.74)
+						(xy 5.355 -17.24) (xy 7.105 -17.24) (xy 7.105 -17.74) (xy 5.355 -17.74)
 					)
 					(width 0)
 					(fill yes)
 				)
 				(gr_poly
 					(pts
-						(xy -5.5 -13.99) (xy -5 -13.99) (xy -5 -17.74) (xy -5.5 -17.74)
+						(xy 5.355 -13.99) (xy 5.855 -13.99) (xy 5.855 -17.74) (xy 5.355 -17.74)
 					)
 					(width 0)
 					(fill yes)
 				)
 				(gr_poly
 					(pts
-						(xy -5.5 -13.99) (xy 6.3 -13.99) (xy 6.3 -14.49) (xy -5.5 -14.49)
+						(xy 5.355 -13.99) (xy 17.155 -13.99) (xy 17.155 -14.49) (xy 5.355 -14.49)
 					)
 					(width 0)
 					(fill yes)
 				)
 			)
-			(uuid "5933972d-af09-48cb-a8ec-05a679bb4209")
+			(uuid "d6d55c95-2906-4150-9248-eacdef57eb67")
 		)
 		(pad "2" smd rect
 			(at -4 0)
 			(size 1 1)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
-			(uuid "f4ced308-25b4-4442-b23f-74d4df3db459")
+			(uuid "f635ba55-6f0d-4ad0-8c05-801fb58e74a7")
 		)
 		(pad "2" smd rect
 			(at 2.5 1)
 			(size 1 1)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
-			(uuid "066f127a-38f9-4084-af8a-b6043c49a1b3")
+			(uuid "815ffbcb-b6a8-4989-8d75-cb5faca4c61f")
 		)
 		(zone
 			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
-			(uuid "c32a6d7b-cfa7-4ae8-b0bd-b07e4d11eb9b")
+			(uuid "6e38e481-08f1-44f1-a14a-d79fc710a079")
 			(hatch edge 0.5)
 			(connect_pads
 				(clearance 0)

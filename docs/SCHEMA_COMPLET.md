@@ -8,7 +8,7 @@ J23 est le câble vers le module, pas son brochage physique. Sa broche 5 est non
 
 ## Antenne
 
-AE1 utilise `VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine`. La broche 1 est sur `/RF_ANT`, relié à `/RF_SRC` par R12 de 0 Ω ; la broche 2 est sur GND. C6 et L1 conservent leurs empreintes 0603. J20 est supprimé. La variante 36 × 20 mm doit encore être simulée à 868 MHz.
+AE1 utilise `VeillePorte_Antennes:IFA_868_CST_36x20_Accord868`. La broche 1 est sur `/RF_ANT`, relié à `/RF_SRC` par R12 de 0 Ω ; la broche 2 est sur GND. C6 et L1 conservent leurs empreintes 0603. J20 est supprimé. La variante 36 × 20 mm est réaccordée dans le modèle CST simplifié : S11 −32,29 dB à 868 MHz ; l’assemblage réel reste à valider.
 
 ## Vérifications actuelles
 

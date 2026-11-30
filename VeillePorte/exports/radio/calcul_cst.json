@@ -1,0 +1,39 @@
+{
+  "logiciel": "CST Studio Suite 2026 Learning Edition",
+  "modele": "veilleporte_868_36x20_accord868.cst",
+  "parametres_geometrie": "veilleporte_868_36x20_accord868.vba.txt",
+  "cellules": 98658,
+  "limite_cellules": 100000,
+  "plage_GHz": [
+    0.75,
+    0.986
+  ],
+  "points_S11": 1001,
+  "maillage": {
+    "StepsPerWaveNear": 14,
+    "StepsPerBoxNear": 18
+  },
+  "critere_energie_configure_dB": -40,
+  "mesures": {
+    "S11_868_dB": -32.29133601189496,
+    "frequence_creux_MHz": 867.763996124268,
+    "S11_creux_dB": -32.71286980477736,
+    "impedance_868_ohms": [
+      48.117953491533314,
+      1.4626550253148798
+    ],
+    "directivite_max_echantillonnee_dBi": 1.944,
+    "direction_max_deg": {
+      "theta": 170.0,
+      "phi": 345.0
+    },
+    "reserve": "Modèle CST simplifié ; la directivité ne mesure pas le gain réalisé ni la portée de la carte assemblée."
+  },
+  "configuration": "Carte simplifiee 40x60x1.6 mm, FR4 er4.3 tanD0.02, PEC, plans de masse externes et port discret50 ohms. Empilage quatre couches, composants et boitier non inclus.",
+  "hashes_sha256": {
+    "cst/veilleporte_868_36x20_accord868.cst": "310a07577479102e65849bbdd4cd506aec7c0d8e296af004d3ce32e6e28201bd",
+    "cst/veilleporte_868_36x20_accord868.vba.txt": "447c43e8572f3f0ff102a60be586740a3b5ef3efacb2919933e74b023b476165",
+    "exports/radio/s11_complexe_868.txt": "f70566571427f859f8e9fb75dc4e17b8e9acbfdc0aa5cacb0b14db4bd26d5e67",
+    "exports/radio/farfield_868.txt": "81abc41bb953d7e12bba302f1fed10383bcaba51683dcdf9a60d5b5a3b241e9d"
+  }
+}

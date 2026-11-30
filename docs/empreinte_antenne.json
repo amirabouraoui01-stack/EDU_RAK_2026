@@ -1,41 +1,125 @@
 {
-  "empreinte": "VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine",
-  "source_cst": "veilleporte_868_36x20_1p6.vba.txt",
-  "rectangles_radiateur": 13,
-  "borne_1": "RF",
-  "borne_2": "GND",
-  "net_tie": "1,2 : court-circuit DC de l IFA volontaire",
-  "repere": "xKiCad=xCST-9 ; yKiCad=40.5-yCST ; ancre PCB (145,47.5) mm",
-  "zone_antenne_mm": [
-    36,
-    20
+  "empreinte": "VeillePorte_Antennes:IFA_868_CST_36x20_Accord868",
+  "source_cst": "veilleporte_868_36x20_accord868.vba.txt",
+  "source_s11": "s11_complexe_868.txt",
+  "parametres_CST": {
+    "x_inner": 15.855,
+    "cap_x": 26.155,
+    "x_feed": 9.0,
+    "y_fourth": 58.0,
+    "x_last": 15.855,
+    "y_third": 53.0,
+    "x_end": 36.5,
+    "pcb_x": 40.0,
+    "pcb_y": 60.0,
+    "pcb_h": 1.6,
+    "cu_t": 0.035,
+    "gnd_y": 40.0,
+    "feed_gap": 0.5,
+    "track_w": 1.0,
+    "x_left": 5.0,
+    "x_right": 36.5,
+    "y_first": 43.0,
+    "y_second": 48.0,
+    "eps_r": 4.3,
+    "loss_tan": 0.02,
+    "f_target": 0.868
+  },
+  "S11_868_dB": -32.29133601189496,
+  "frequence_creux_MHz": 867.763996124268,
+  "S11_creux_dB": -32.71286980477736,
+  "rectangles_CST": [
+    [
+      "Antenna",
+      4.5,
+      5.5,
+      40.5,
+      43.5
+    ],
+    [
+      "Arm_1",
+      4.5,
+      37.0,
+      42.5,
+      43.5
+    ],
+    [
+      "Bend",
+      36.0,
+      37.0,
+      42.5,
+      48.5
+    ],
+    [
+      "Arm_2",
+      15.355,
+      37.0,
+      47.5,
+      48.5
+    ],
+    [
+      "Bend_2",
+      15.355,
+      16.355,
+      47.5,
+      53.5
+    ],
+    [
+      "Arm_3",
+      15.355,
+      37.0,
+      52.5,
+      53.5
+    ],
+    [
+      "Bend_3",
+      36.0,
+      37.0,
+      52.5,
+      58.5
+    ],
+    [
+      "Arm_4",
+      15.355,
+      37.0,
+      57.5,
+      58.5
+    ],
+    [
+      "Short_IFA",
+      4.5,
+      5.5,
+      40.0,
+      43.5
+    ],
+    [
+      "Feed_IFA",
+      8.5,
+      9.5,
+      40.5,
+      43.5
+    ],
+    [
+      "Retour_1",
+      14.355,
+      16.105,
+      57.75,
+      58.25
+    ],
+    [
+      "Retour_2",
+      14.355,
+      14.855,
+      54.5,
+      58.25
+    ],
+    [
+      "Retour_3",
+      14.355,
+      26.155,
+      54.5,
+      55.0
+    ]
   ],
-  "PCB_reference_mm": [
-    40,
-    60,
-    1.6
-  ],
-  "plan_masse": "Reference CST : 30x40 mm deux faces. PCB courant : plan In2.Cu et remplissages GND des faces externes, uniquement sous electronique ; aucun plan sous radiateur.",
-  "modes_soudure": "pas de pate a braser sur le radiateur ; ouverture de masque sur les pistes",
-  "contact_GND_IFA_local_mm": [
-    -4,
-    0
-  ],
-  "autre_pastille_GND_locale_mm": [
-    2.5,
-    1
-  ],
-  "zone_exclusion_couches": [
-    "F.Cu",
-    "In1.Cu",
-    "In2.Cu",
-    "B.Cu"
-  ],
-  "cuivre_mm": [
-    33.5,
-    18.5
-  ],
-  "statut_RF": "Variante elargie non simulee : aucun resultat S11/farfield valide pour cette geometrie",
-  "base_historique": "veilleporte_868_piste_basse.vba.txt, 30x20 mm et substrat 0.8 mm",
-  "geometrie_source": "Voir le VBA source courant pour les 13 rectangles du radiateur."
+  "reserve": "Accord du modele CST simplifie uniquement ; empilage reel, boitier et prototype a valider."
 }
