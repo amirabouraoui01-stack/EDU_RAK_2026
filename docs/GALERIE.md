@@ -1,11 +1,12 @@
-# Fichiers visuels de la version retenue
+# Vues du projet courant
 
 [Accueil](../README.md)
 
-- [Schéma complet A2 en PDF](../VeillePorte/veilleporte_complet.pdf)
-- [Schéma KiCad modifiable](../VeillePorte/veilleporte_complet.kicad_pro)
-- [Aperçu CST de l’antenne IFA à piste fine](../VeillePorte/cst/veilleporte_868_piste_basse.png)
-- [Empreinte KiCad de l’antenne](../VeillePorte/footprints/VeillePorte_Antennes.pretty/IFA_868_CST_30x20_PisteFine.kicad_mod)
+![PCB actuel — antenne élargie 36 × 20 mm](../VeillePorte/exports/vue_3d.png)
 
-L’image CST montre la géométrie du modèle, pas le diagramme de rayonnement. L’export du farfield reste à faire. Aucun PCB VeillePorte final n’a encore été placé ou fabriqué.
+- [Vue de dessus](../VeillePorte/exports/vue_dessus.png) · [Vue de dessous](../VeillePorte/exports/vue_dessous.png)
+- [Modèle STEP](../VeillePorte/exports/veilleporte.step)
+- [Projet KiCad](../VeillePorte/veilleporte_complet.kicad_pro) · [Schéma PDF A2](../VeillePorte/veilleporte_complet.pdf)
+- [Empreinte courante 36 × 20 mm](../VeillePorte/footprints/VeillePorte_Antennes.pretty/IFA_868_CST_36x20_PisteFine.kicad_mod)
 
+La variante actuelle 36 × 20 mm n’a pas encore de simulation S11/farfield. L’[aperçu CST historique 30 × 20 mm](../archives/reference_antenne_30x20/veilleporte_868_piste_basse.png) est conservé avec ses données d’origine ; il ne valide pas la nouvelle variante.

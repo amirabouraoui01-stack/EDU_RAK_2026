@@ -7,7 +7,7 @@ PROJECT = ROOT / 'VeillePorte'
 LIB = PROJECT / 'footprints/VeillePorte_Antennes.pretty'
 NAME = 'veilleporte_868_36x20_1p6'
 
-footprint = (LIB / 'IFA_868_CST_30x20_PisteFine.kicad_mod').read_text(encoding='utf-8')
+footprint = (ROOT / 'archives/reference_antenne_30x20/IFA_868_CST_30x20_PisteFine.kicad_mod').read_text(encoding='utf-8')
 footprint = footprint.replace('IFA_868_CST_30x20_PisteFine', 'IFA_868_CST_36x20_PisteFine')
 for old, new in [
     ('(xy 23.17 ', '(xy 28 '), ('(xy 22.17 ', '(xy 27 '),
@@ -20,7 +20,7 @@ footprint = footprint.replace('copie 2D du modele CST piste fine',
                               'variante elargie 36x20, accord 868 MHz a revalider')
 (LIB / 'IFA_868_CST_36x20_PisteFine.kicad_mod').write_text(footprint, encoding='utf-8', newline='\n')
 
-source = (PROJECT / 'cst/veilleporte_868_piste_basse.vba.txt').read_text(encoding='utf-8')
+source = (ROOT / 'archives/reference_antenne_30x20/veilleporte_868_piste_basse.vba.txt').read_text(encoding='utf-8')
 params = {'pcb_x': 40, 'pcb_h': 1.6, 'x_left': 5, 'x_feed': 9,
           'x_right': 36.5, 'x_end': 36.5, 'x_last': 5, 'cap_x': 15.3}
 for name, value in params.items():

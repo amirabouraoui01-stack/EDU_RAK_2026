@@ -8,15 +8,15 @@ J23 est le câble vers le module, pas son brochage physique. Sa broche 5 est non
 
 ## Antenne
 
-AE1 utilise l’empreinte locale VeillePorte_Antennes:IFA_868_CST_30x20_PisteFine. La broche 1 est sur /RF ; la broche 2 est sur le net de masse du projet. J20 est aussi sur le réseau RF : le routage du PCB devra choisir la topologie RF finale.
+AE1 utilise `VeillePorte_Antennes:IFA_868_CST_36x20_PisteFine`. La broche 1 est sur `/RF_ANT`, relié à `/RF_SRC` par R12 de 0 Ω ; la broche 2 est sur GND. C6 et L1 conservent leurs empreintes 0603. J20 est supprimé. La variante 36 × 20 mm doit encore être simulée à 868 MHz.
 
 ## Vérifications actuelles
 
-Le netlist KiCad compte 45 composants et 43 groupes de connexions. Le rapport ERC indique 0 erreur et 3 avertissements conservés : symbole BQ intégré différent de la bibliothèque, alias de masse EN/GND et labels local/global de masse. Le script de vérification contrôle le netlist final, le raccordement de l’antenne et les réglages autorisés du BQ25570 à partir de l’archive EDU RAK.
+La netlist KiCad compte 47 composants et 44 groupes de connexions. L’ERC indique 0 erreur et 3 avertissements connus : symboles BQ25570 et RAK3172 différents de leurs copies de bibliothèque, et label local/global de même nom. Le DRC et la concordance schéma/PCB indiquent 0 violation et 0 connexion manquante.
 
 - [Netlist finale](../VeillePorte/veilleporte_complet.net)
 - [Rapport ERC final](../VeillePorte/erc_complet.json)
-- [Rapport de vérification](verification_schema_complet.json)
+- [Vérification PCB actuelle](../VeillePorte/exports/verification_pcb.json)
 
-Le PCB, le firmware et les essais physiques restent à réaliser. Le schéma ne valide pas le fonctionnement sur banc.
+Le PCB est routé ; la validation RF, le firmware et les essais physiques restent à réaliser.
 
