@@ -1,43 +1,45 @@
-# Projet KiCad retenu — VeillePorte
+# Projet KiCad courant — VeillePorte
 
-Ouvrir **veilleporte_complet.kicad_pro**. Le PCB courant est **veilleporte_complet.kicad_pcb** ; les anciennes versions sont conservées dans `../archives/2026-10-28_avant_reprise_40x60.zip`.
+Ouvrir **veilleporte_complet.kicad_pro** pour le schéma et le PCB quatre couches **40 × 60 × 1,6 mm**. L’épaisseur reprend le projet de Dorian DIANA. Les versions précédentes sont conservées dans `../archives/`.
 
-La carte mesure **40 × 60 × 1,6 mm**, en quatre couches. L’épaisseur de 1,6 mm reprend le fichier `project_v1.kicad_pcb` de Dorian DIANA. Le radiateur issu de CST est conservé dans une zone de **36 × 20 mm**, soit 30 % de la surface de carte. Le FR4 reste présent sous l’antenne ; aucun plan de cuivre ne passe sous sa zone rayonnante.
+## Antenne réaccordée à 868 MHz
 
-| Couche | Utilisation actuelle |
+L’empreinte active est **IFA_868_CST_36x20_Accord868**. Elle est générée depuis les 13 rectangles de la géométrie CST calculée. Les branches hautes ont été raccourcies : l’extension uniforme précédente n’était pas accordée.
+
+- Zone réservée : **36 × 20 mm**, 2 mm de marge latérale, sans plan de cuivre sous le radiateur sur les quatre couches ; FR4 conservé.
+- Encombrement du cuivre accordé : **32,5 × 18,5 mm** ; contacts RF et GND à leur emplacement initial.
+- **S11 simulé à 868 MHz : −32,29 dB**, creux à **867,764 MHz**, −32,71 dB.
+- Impédance simulée : **48,12 + j1,46 Ω** ; maillage final **98 658 cellules**.
+- Directivité maximale échantillonnée : **1,944 dBi**.
+- Modèle actif : `cst/veilleporte_868_36x20_accord868.cst`, accompagné de son dossier de résultats local et du VBA géométrique.
+
+Les données brutes et figures sont dans [exports/radio](exports/radio/). L’accord est celui du **modèle CST simplifié** (FR4, masses externes et port discret 50 Ω). Il ne valide pas l’empilage quatre couches, la ligne RF du PCB, le boîtier ni l’assemblage réel. La directivité n’est pas le gain réalisé ; le prototype doit être mesuré au VNA.
+
+## Couches et composants
+
+| Couche | Utilisation |
 |---|---|
-| F.Cu | Composants, alimentations, trajet RF et raccords locaux aux vias |
-| In1.Cu | Liaisons de signaux, dont celles du RAK3172 |
+| F.Cu | Composants, alimentations, trajet RF et raccords aux vias |
+| In1.Cu | Signaux, dont ceux du RAK3172 |
 | In2.Cu | Plan GND, sans piste de signal |
-| B.Cu | Composants au dos, autres liaisons et raccords locaux |
+| B.Cu | Composants au dos, autres liaisons et raccords |
 
-Des remplissages GND sur les faces externes rejoignent le plan In2.Cu par les vias de masse. Le PCB comporte **427 segments et 55 vias, dont 19 GND**. Tous les vias sont percés à **0,30 mm minimum**. L’audit de chaque segment figure dans `exports/audit_pistes.csv` ; les courts raccords aux pastilles ou vias sont distingués des segments droits et à 45°.
+Le routage comporte 427 segments et 55 vias, dont 19 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
 
-Les **47 empreintes du schéma** sont présentes. Le capteur reste le module externe VL53L4CD Pololu 3692 raccordé à J23 : le détecteur lui-même ne se trouve pas sur cette carte. Les connecteurs J3/J4/J19/J21/J22/J23 sont placés sur les côtés. J10 fournit deux pastilles traversantes de perçage 1 mm pour souder directement les fils du panneau solaire.
+Les 47 empreintes du schéma sont présentes. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les connecteurs sont disposés sur les côtés. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
 
-R12, C6 et L1 gardent leurs empreintes **0603**. R12 vaut 0 Ω ; C6/L1 restent non montés pour l’adaptation RF. **C22 est conservé non monté**. La branche de court-circuit de l’IFA touche sa pastille GND ; le cuivre a été élargi et doit être réaccordé dans CST. La zone d’exclusion et les contours de l’empreinte sont maintenant orientés avec le radiateur.
+R12, C6 et L1 conservent leurs empreintes RF 0603 ; R12 vaut 0 Ω, C6/L1 sont non montés. **C22 reste non monté**. La branche de court-circuit IFA touche sa pastille GND, avec net tie 1/2 intentionnel.
 
-## Vérifications
+## Vérifications et fichiers
 
-- `pcb_drc.json` : **0 erreur, 0 avertissement, 0 connexion manquante et 0 problème de concordance schéma/PCB**.
-- `erc_complet.json` : **0 erreur, 3 avertissements connus**, conservés visibles : symboles BQ25570 et RAK différents des copies de bibliothèque, et label local/global de même nom.
-- `exports/verification_pcb.json` : dimensions, vias, couches, DNP et empreintes RF.
-- Le fil RF inutile se terminant dans le vide a été supprimé du schéma, sans changer le réseau électrique.
+- `pcb_drc.json` : **0 violation, 0 connexion manquante, 0 écart schéma/PCB**.
+- `erc_complet.json` : **0 erreur et 3 avertissements connus**, conservés visibles.
+- `exports/audit_pistes.csv` : audit de chaque segment.
+- `exports/verification_pcb.json` : dimensions, vias, DNP et empreintes.
+- `exports/radio/calcul_cst.json` : configuration, mesures et empreintes SHA-256 des données radio.
 
-## Vues et exports
+[Vue 3D](exports/vue_3d.png) · [Dessus](exports/vue_dessus.png) · [Dessous](exports/vue_dessous.png) · [STEP](exports/veilleporte.step)
 
-- [Vue 3D](exports/vue_3d.png)
-- [Dessus](exports/vue_dessus.png) · [Dessous](exports/vue_dessous.png)
-- [Assemblage STEP avec cuivre et modèles montés](exports/veilleporte.step)
-- [Implantation dessus](implantation.svg) · [Implantation dessous](implantation_dos.svg)
-- [Schéma PDF A2](veilleporte_complet.pdf) · [Netlist](veilleporte_complet.net)
+[Schéma PDF](veilleporte_complet.pdf) · [Netlist](veilleporte_complet.net) · [S11](exports/radio/s11_868.png) · [Farfield](exports/radio/farfield_868.png)
 
-**Validation RF restante :** le DRC valide les règles géométriques et les connexions, pas l’accord de l’antenne ni l’impédance de la ligne RF. Le CST historique utilisait une carte 30 × 60 mm de 0,8 mm ; le PCB courant est 40 × 60 mm de 1,6 mm. L’empilage réel, l’accord à 868 MHz, le panneau solaire et le boîtier doivent être repris dans la simulation et contrôlés sur prototype avant fabrication en série. Aucun fichier Gerber n’est présenté comme prêt à fabriquer.
-
-## Anciennes versions et fichiers à ouvrir
-
-Projet courant : `veilleporte_complet.kicad_pro`. Modèle CST courant : `cst/veilleporte_868_36x20_1p6.cst`, avec son dossier de résultats du même nom. Les anciens essais sont conservés dans `../archives/nettoyage_2026-11-30/` ; les vues actuelles restent dans `exports/`. Les dossiers `footprints/`, `3dmodels/` et les tables de bibliothèques sont indispensables.
-
-## Variante élargie du 30 novembre 2026
-
-Zone 36 × 20 mm, de x = 138 à 174 mm : 2 mm de marge par côté. Cuivre : 33,5 × 18,5 mm ; marges cuivre de 3,5 mm à gauche et 3 mm à droite. Les contacts RF/GND restent fixes. Le nouveau fichier `cst/veilleporte_868_36x20_1p6.cst` contient la géométrie sur FR4 1,6 mm. **Cette variante n’a pas encore de résultat S11 ni farfield.** Les anciens résultats restent ceux de la référence 30 × 20 mm. Génération reproductible : `tools/adapter_antenne_36x20.py`. Sauvegarde préalable : `../archives/2026-11-30_avant_antenne_36x20.zip`.
+Les bibliothèques `footprints/`, `3dmodels/`, `VeillePorte.kicad_sym`, `fp-lib-table` et `sym-lib-table` sont nécessaires. Le générateur courant est `../tools/generer_antenne_accordee.py` ; il contrôle l’accord des données S11 fournies avant d’écrire l’empreinte.

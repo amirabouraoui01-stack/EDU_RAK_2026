@@ -2,6 +2,29 @@
 
 # VeillePorte
 
+<p align="center"><img src="VeillePorte/exports/vue_3d.png" alt="Carte VeillePorte avec antenne réaccordée" width="720"></p>
+
+<p align="center"><b>40 × 60 mm · quatre couches · LoRaWAN 868 MHz · capteur IR</b></p>
+
+## Antenne : résultats CST à 868 MHz
+
+| Mesure simulée | Résultat |
+|---|---|
+| S11 à 868 MHz | **−32,3 dB** |
+| Minimum de S11 | **867,76 MHz**, −32,7 dB |
+| Impédance à 868 MHz | **48,1 + j1,5 Ω** |
+| Directivité maximale échantillonnée | **1,94 dBi** |
+| Maillage final | **98 658 cellules**, limite de licence 100 000 |
+
+Ces résultats décrivent le **modèle d’antenne simplifié**, sur FR4 de 1,6 mm et port discret 50 Ω. Ils ne valident pas encore l’empilage quatre couches, la ligne RF, le boîtier ni la carte assemblée. La directivité est distincte du gain réalisé.
+
+![S11 avant et après réglage à 868 MHz](VeillePorte/exports/radio/s11_868.png)
+
+![Farfield CST : directivité et coupes à 868 MHz](VeillePorte/exports/radio/farfield_868.png)
+
+[Modèle CST accordé](VeillePorte/cst/veilleporte_868_36x20_accord868.cst) · [Données et figures](VeillePorte/exports/radio/) · [Détail du réglage](docs/ANTENNE_CST.md)
+
+
 Projet d’Amira : concevoir un dispositif pédagogique qui signale l’état ouvert ou fermé d’une porte dans l’accompagnement de personnes atteintes de la maladie d’Alzheimer. Le capteur infrarouge mesure la distance à une cible fixée sur la porte. Le RAK3172 transmet l’état par LoRaWAN 868 MHz.
 
 Le système ne reconnaît personne, n’identifie pas le sens de passage et ne prouve pas qu’une personne est sortie. Il complète l’information disponible pour le personnel ; il ne remplace pas l’accompagnement humain.
@@ -26,7 +49,7 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 - PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; plan GND sur In2.Cu, 19 vias GND et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
-- Antenne : géométrie élargie à simuler, zone 36 × 20 mm. Accord à 868 MHz à revalider sur le PCB de 1,6 mm et dans le boîtier ; le résultat CST historique ne valide pas cette nouvelle carte.
+- Antenne : géométrie réaccordée dans CST à 868 MHz et reportée dans KiCad, zone 36 × 20 mm. S11 simulé −32,3 dB à 868 MHz ; intégration réelle et prototype à valider.
 - Firmware, mesures d’autonomie et essais radio sur prototype : à réaliser.
 
 La carte routée de l’ancienne version accéléromètre n’est pas une carte VeillePorte et n’est plus présentée comme version courante. Aucun prototype n’a été validé sur banc.

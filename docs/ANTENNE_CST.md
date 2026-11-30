@@ -1,25 +1,35 @@
-# Antenne IFA 868 MHz — variante courante et référence historique
+# Réglage de l’antenne à 868 MHz
 
-[Accueil](../README.md) · [Modèle CST et fichiers](../VeillePorte/cst/README.md) · [Empreinte KiCad](EMPREINTE_ANTENNE.md)
+[Accueil](../README.md) · [Modèle CST](../VeillePorte/cst/veilleporte_868_36x20_accord868.cst) · [Empreinte](EMPREINTE_ANTENNE.md)
 
-La variante courante est **36 × 20 mm sur PCB 40 × 60 × 1,6 mm** : [ouvrir le modèle CST](../VeillePorte/cst/veilleporte_868_36x20_1p6.cst). Elle n’a pas encore été simulée. Les résultats ci-dessous concernent uniquement la référence historique archivée.
+La variante simplement élargie n’était pas accordée : son S11 recalculé à 868 MHz était d’environ **−0,07 dB**. Le méandre a donc été redessiné, puis simulé avant d’être reporté dans KiCad. La zone réservée reste **36 × 20 mm**, avec 2 mm de marge latérale. Les contacts RF/GND et le routage électrique sont conservés.
 
-Le modèle historique est une antenne imprimée en F inversé, sur une carte théorique de 30 × 60 × 0,8 mm. Le radiateur occupe l’extrémité de 30 × 20 mm ; le plan de masse couvre les 40 mm restants. Le grand rectangle de réglage a été remplacé par un retour de piste de 0,5 mm.
+| Étape | Résultat |
+|---|---|
+| Élargissement sans réglage | S11 ≈ −0,07 dB à 868 MHz ; creux vers 718 MHz et 1 109 MHz |
+| Premier raccourcissement | Creux à 837,45 MHz |
+| Réglage intermédiaire | S11 ≈ −20,45 dB à 868 MHz ; creux à 870,14 MHz |
+| Réglage sur premier maillage | S11 ≈ −33,48 dB à 868 MHz ; 92 340 cellules |
+| Contrôle affiné puis dernière correction | **S11 ≈ −32,29 dB à 868 MHz**, creux à **867,764 MHz**, **98 658 cellules** |
 
-## Résultat CST disponible
+Le réglage final utilise `x_inner = x_last = 15,855 mm`, `x_right = 36,5 mm`, `cap_x = 26,155 mm` et `x_feed = 9 mm` dans le repère CST. La largeur de piste principale est 1 mm, celle du retour 0,5 mm. La conversion vers le PCB conserve les points d’entrée et de court-circuit. Le générateur lit les 13 rectangles de cuivre du VBA CST et refuse un export S11 insuffisant à 868 MHz.
 
-- S11 à 868 MHz : **−12,01 dB**.
-- Minimum échantillonné : **−13,51 dB vers 865,32 MHz**.
-- Maillage : **82 620 cellules** ; critère d’énergie −40 dB atteint.
-- [Modèle CST](../archives/reference_antenne_30x20/veilleporte_868_piste_basse.cst) · [Export S11](../archives/reference_antenne_30x20/s11_veilleporte_868_piste_basse.txt) · [Synthèse](../archives/reference_antenne_30x20/synthese_piste_fine.json).
+Le premier essai de raffinement a dépassé la limite de licence : il n’a pas de S11 valide. Le contrôle fin a utilisé une bande plus étroite (750–986 MHz) et les paramètres de maillage 14/18 pour rester sous 100 000 cellules. La fenêtre spectrale et le maillage ont changé ensemble ; ce contrôle ne constitue pas une étude complète de convergence.
 
-Le moniteur farfield est défini à 868 MHz, mais son diagramme n’a pas encore été exporté comme image ou fichier de données. Le S11 n’indique pas à lui seul le gain, le rendement ou la forme du rayonnement. L’export sera à réaliser dans CST après ouverture du modèle et chargement ou recalcul des résultats.
+![S11 simulé avant et après accord](../VeillePorte/exports/radio/s11_868.png)
 
-## Hypothèses et limites
+## Rayonnement à 868 MHz
 
-La simulation est une carte seule avec substrat FR4 supposé (εr = 4,3 ; tan δ = 0,02) et conducteurs PEC. Elle simplifie le plan de masse, le pont entre faces et l’excitation 50 Ω. Elle ne comprend ni le RAK3172 détaillé, ni le connecteur, ni le panneau solaire 50 × 50 mm, ni les fils, le boîtier, la colle ou le support de porte. Le rendement, l’accord final et la portée ne sont donc pas validés.
+L’export CST décrit la **directivité** : maximum échantillonné **1,944 dBi**. Le diagramme et ses coupes sont tracés depuis les données angulaires CST, sans modèle de rayonnement inventé. Ils ne donnent ni le rendement ni le gain réalisé de l’assemblage.
 
-L’empreinte active AE1 réserve 36 × 20 mm. Le PCB quatre couches est routé, avec plan GND sur In2.Cu et connexions RF vers AE1. Le modèle courant simplifié et l’empilage réel doivent être repris pour valider l’accord.
+![Directivité simulée à 868 MHz](../VeillePorte/exports/radio/farfield_868.png)
 
-Le croquis d’implantation panneau/boîtier est une hypothèse mécanique, pas un résultat de simulation. La géométrie doit être recalculée avec les matériaux réels puis mesurée au VNA sur prototype.
+- [S11 complexe brut](../VeillePorte/exports/radio/s11_complexe_868.txt)
+- [Farfield brut](../VeillePorte/exports/radio/farfield_868.txt)
+- [Mesures et impédance](../VeillePorte/exports/radio/mesures_radio.json)
+- [Configuration et empreintes des fichiers](../VeillePorte/exports/radio/calcul_cst.json)
+- [Historique des essais](../archives/accord_RF_2026-11-30/comparaison_essais.json)
 
+## Limites du modèle
+
+La simulation est celle d’une carte simplifiée 40 × 60 × 1,6 mm : FR4 supposé εr = 4,3, tan δ = 0,02, métal PEC, masses de référence sur les faces externes et port discret 50 Ω. Elle ne contient pas l’empilage quatre couches avec plan In2.Cu, la ligne RF réelle, les composants, le panneau solaire, les fils ni le boîtier. Le S11 du modèle ne valide pas ces éléments : le prototype doit être mesuré au VNA et l’intégration réelle simulée avant fabrication en série.

@@ -1,0 +1,15 @@
+{
+  "S11_868_dB": -32.29133601189496,
+  "frequence_creux_MHz": 867.763996124268,
+  "S11_creux_dB": -32.71286980477736,
+  "impedance_868_ohms": [
+    48.117953491533314,
+    1.4626550253148798
+  ],
+  "directivite_max_echantillonnee_dBi": 1.944,
+  "direction_max_deg": {
+    "theta": 170.0,
+    "phi": 345.0
+  },
+  "reserve": "Modèle CST simplifié ; la directivité ne mesure pas le gain réalisé ni la portée de la carte assemblée."
+}

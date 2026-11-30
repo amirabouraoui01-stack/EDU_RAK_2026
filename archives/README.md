@@ -7,3 +7,5 @@
 Le projet actif à ouvrir est `../VeillePorte/veilleporte_complet.kicad_pro`.
 
 `2026-11-30_avant_antenne_36x20.zip` conserve les fichiers de conception et le modèle CST avant élargissement.
+
+`2026-11-30_avant_accord_RF.zip` et `2026-11-30_avant_report_accord_KiCad.zip` conservent les entrées avant accord et avant report dans KiCad. `antenne_36x20_avant_accord/` conserve l’ancienne variante élargie ; `accord_RF_2026-11-30/` documente les essais et le contrôle de maillage.

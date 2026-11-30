@@ -7,6 +7,12 @@
 - [Vue de dessus](../VeillePorte/exports/vue_dessus.png) · [Vue de dessous](../VeillePorte/exports/vue_dessous.png)
 - [Modèle STEP](../VeillePorte/exports/veilleporte.step)
 - [Projet KiCad](../VeillePorte/veilleporte_complet.kicad_pro) · [Schéma PDF A2](../VeillePorte/veilleporte_complet.pdf)
-- [Empreinte courante 36 × 20 mm](../VeillePorte/footprints/VeillePorte_Antennes.pretty/IFA_868_CST_36x20_PisteFine.kicad_mod)
+- [Empreinte courante 36 × 20 mm](../VeillePorte/footprints/VeillePorte_Antennes.pretty/IFA_868_CST_36x20_Accord868.kicad_mod)
 
-La variante actuelle 36 × 20 mm n’a pas encore de simulation S11/farfield. L’[aperçu CST historique 30 × 20 mm](../archives/reference_antenne_30x20/veilleporte_868_piste_basse.png) est conservé avec ses données d’origine ; il ne valide pas la nouvelle variante.
+## Résultats CST courants
+
+![S11 calculé à 868 MHz](../VeillePorte/exports/radio/s11_868.png)
+
+![Farfield : directivité à 868 MHz](../VeillePorte/exports/radio/farfield_868.png)
+
+Ces résultats correspondent au modèle simplifié de l’antenne accordée, et non à une mesure sur prototype. L’ancienne référence 30 × 20 mm est conservée dans les archives.

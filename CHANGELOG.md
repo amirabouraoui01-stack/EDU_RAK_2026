@@ -1,5 +1,14 @@
 # État publié — 27 octobre 2026
 
+## 2026-11-30 — Accord CST à 868 MHz et report KiCad
+
+- Diagnostic de la variante élargie : S11 voisin de −0,07 dB à 868 MHz.
+- Raccourcissement des branches hautes et réglage du retour ; contacts RF/GND et zone 36 × 20 mm conservés.
+- Résultat final : S11 −32,29 dB à 868 MHz, minimum 867,764 MHz ; maillage 98 658 cellules sous la limite de licence.
+- Géométrie CST reportée dans l’empreinte KiCad, DRC et parité sans violation ni connexion manquante.
+- S11 complexe, farfield, figures, page d’accueil GitHub, vues 3D et STEP actualisés.
+- Ancienne variante et essais archivés. Validation du PCB réel et du boîtier encore nécessaire.
+
 ## 2026-11-30 — Zone antenne 36 × 20 mm
 
 - Sauvegarde avant modification ; cuivre élargi à 33,5 × 18,5 mm, contacts RF et GND conservés.
