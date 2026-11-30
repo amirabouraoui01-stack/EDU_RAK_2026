@@ -1,0 +1,326 @@
+{
+  "archives": [
+    {
+      "origine": "VeillePorte\\cst\\antenna.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\antenna.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\creer_antenne_868.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\creer_antenne_868.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\execution_macro.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\execution_macro.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\exporter_complexe.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\exporter_complexe.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\export_farfield.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\export_farfield.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\geometrie_868_initiale.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\geometrie_868_initiale.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\geometrie_quatre_branches.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\geometrie_quatre_branches.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\geometrie_trois_branches.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\geometrie_trois_branches.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\ifa.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\ifa.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\ifa.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\ifa.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\iteration_2.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\iteration_2.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\iteration_2.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\iteration_2.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\modele_initial.json",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\modele_initial.json"
+    },
+    {
+      "origine": "VeillePorte\\cst\\quatre_branches.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\quatre_branches.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\quatre_branches.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\quatre_branches.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\s11_complexe_trois.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\s11_complexe_trois.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\s11_veilleporte_868_fin.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\s11_veilleporte_868_fin.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\s11_veilleporte_868_final.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\s11_veilleporte_868_final.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\s11_veilleporte_868_piste.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\s11_veilleporte_868_piste.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\simulation_initiale.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\simulation_initiale.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\simuler_antenne_868.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\simuler_antenne_868.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\trois_branches.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\trois_branches.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\trois_branches.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\trois_branches.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_accord",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_accord"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_accord.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_accord.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_accord.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_accord.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_accord.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_accord.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_accord.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_accord.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ajuste",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ajuste"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ajuste.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ajuste.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ajuste.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ajuste.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ajuste.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ajuste.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ajuste.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ajuste.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_controle",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_controle"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_controle.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_controle.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_controle.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_controle.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_controle.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_controle.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_controle.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_controle.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_convergence",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_convergence"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_convergence.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_convergence.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_convergence.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_convergence.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_convergence.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_convergence.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_convergence.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_convergence.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_fin",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_fin"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_fin.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_fin.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_fin.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_fin.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_fin.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_fin.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_fin.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_fin.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_final",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_final"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_final.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_final.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_final.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_final.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_final.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_final.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_final.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_final.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ifa",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ifa"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ifa.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ifa.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_ifa.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_ifa.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_initial",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_initial"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_initial.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_initial.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_initial.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_initial.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_optimisation",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_optimisation"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_optimisation.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_optimisation.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste.bas",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste.bas"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste.vba.txt",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste.vba.txt"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_piste_basse.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_piste_basse.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_quatre_branches",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_quatre_branches"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_quatre_branches.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_quatre_branches.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_quatre_branches.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_quatre_branches.png"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_reference",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_reference"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_reference.log",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_reference.log"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_trois_branches",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_trois_branches"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_trois_branches.cst",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_trois_branches.cst"
+    },
+    {
+      "origine": "VeillePorte\\cst\\veilleporte_868_trois_branches.png",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_essais_CST\\veilleporte_868_trois_branches.png"
+    },
+    {
+      "origine": "VeillePorte\\.history",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_fichiers_KiCad\\.history"
+    },
+    {
+      "origine": "VeillePorte\\autoroute_filtered_candidate.kicad_prl",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_fichiers_KiCad\\autoroute_filtered_candidate.kicad_prl"
+    },
+    {
+      "origine": "VeillePorte\\veilleporte_4couches_plan.kicad_prl",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_fichiers_KiCad\\veilleporte_4couches_plan.kicad_prl"
+    },
+    {
+      "origine": "VeillePorte\\veilleporte_v2_2couches.kicad_prl",
+      "archive": "archives\\nettoyage_2026-11-30\\anciens_fichiers_KiCad\\veilleporte_v2_2couches.kicad_prl"
+    }
+  ],
+  "non_deplaces": [
+    {
+      "origine": "VeillePorte\\cst\\antenna",
+      "raison": "[WinError 5] Accès refusé: 'C:\\\\Users\\\\amira\\\\Desktop\\\\projet_kicad\\\\EDU_RAK_2026\\\\VeillePorte\\\\cst\\\\antenna' -> 'C:\\\\Users\\\\amira\\\\Desktop\\\\projet_kicad\\\\EDU_RAK_2026\\\\archives\\\\nettoyage_2026-11-30\\\\anciens_essais_CST\\\\antenna'"
+    }
+  ]
+}
