@@ -2,9 +2,9 @@
 
 # VeillePorte
 
-| Recto · antenne et module radio | Verso · résistances et condensateurs |
+| Recto · antenne et tous les composants | Verso · routage et fixations |
 | :---: | :---: |
-| <img src="VeillePorte/exports/vue_dessus.png" alt="Recto de VeillePorte, antenne et module radio" width="360"> | <img src="VeillePorte/exports/vue_dessous.png" alt="Verso de VeillePorte, résistances et condensateurs" width="360"> |
+| <img src="VeillePorte/exports/vue_dessus.png" alt="Recto de VeillePorte avec tous les composants" width="360"> | <img src="VeillePorte/exports/vue_dessous.png" alt="Verso de VeillePorte avec routage et fixations" width="360"> |
 
 [Vue 3D en perspective](VeillePorte/exports/vue_3d.png) · [STEP de la carte assemblée](VeillePorte/exports/veilleporte.step) · [STEP avec toutes les empreintes, y compris les options non montées](VeillePorte/exports/veilleporte_toutes_empreintes.step)
 
@@ -50,7 +50,7 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 ## État actuel
 
 - Schéma : 47 composants ; 0 erreur ERC et 3 avertissements documentés.
-- PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; plan GND sur In2.Cu, 19 vias GND et perçages de vias de 0,3 mm minimum.
+- PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; assemblage au recto, plan GND sur In2.Cu et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
 - Antenne : géométrie réaccordée dans CST à 868 MHz et reportée dans KiCad, zone 36 × 20 mm. S11 simulé −32,3 dB à 868 MHz ; intégration réelle et prototype à valider.

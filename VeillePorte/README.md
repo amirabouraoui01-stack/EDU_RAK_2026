@@ -19,14 +19,14 @@ Les données brutes et figures sont dans [exports/radio](exports/radio/). L’ac
 
 | Couche | Utilisation |
 |---|---|
-| F.Cu | Composants, alimentations, trajet RF et raccords aux vias |
+| F.Cu | Tous les composants, alimentations, trajet RF et raccords aux vias |
 | In1.Cu | Signaux, dont ceux du RAK3172 |
 | In2.Cu | Plan GND, sans piste de signal |
-| B.Cu | Composants au dos, autres liaisons et raccords |
+| B.Cu | Liaisons et raccords |
 
-Le routage comporte 427 segments et 55 vias, dont 19 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
+Le routage comporte 454 segments et 52 vias, dont 11 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
 
-Les 47 empreintes du schéma sont présentes. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les connecteurs sont disposés sur les côtés. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
+Les 47 empreintes du schéma sont placées au recto. Les trois trous de fixation sont des empreintes mécaniques. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les connecteurs sont disposés sur les côtés. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
 
 R12, C6 et L1 conservent leurs empreintes RF 0603 ; R12 vaut 0 Ω, C6/L1 sont non montés. **C22 reste non monté**. La branche de court-circuit IFA touche sa pastille GND, avec net tie 1/2 intentionnel.
 
