@@ -2,7 +2,11 @@
 
 # VeillePorte
 
-<p align="center"><img src="VeillePorte/exports/vue_3d.png" alt="Carte VeillePorte avec antenne réaccordée" width="720"></p>
+| Recto · antenne et module radio | Verso · résistances et condensateurs |
+| :---: | :---: |
+| <img src="VeillePorte/exports/vue_dessus.png" alt="Recto de VeillePorte, antenne et module radio" width="360"> | <img src="VeillePorte/exports/vue_dessous.png" alt="Verso de VeillePorte, résistances et condensateurs" width="360"> |
+
+[Vue 3D en perspective](VeillePorte/exports/vue_3d.png) · [STEP de la carte assemblée](VeillePorte/exports/veilleporte.step) · [STEP avec toutes les empreintes, y compris les options non montées](VeillePorte/exports/veilleporte_toutes_empreintes.step)
 
 <p align="center"><b>40 × 60 mm · quatre couches · LoRaWAN 868 MHz · capteur IR</b></p>
 
