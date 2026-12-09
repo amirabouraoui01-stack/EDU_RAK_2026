@@ -22,11 +22,11 @@ VOUT          = VBIAS × (1 + ROUT2/ROUT1)
 | Réglage | Résistances | Résultat nominal |
 |---|---|---|
 | Fin de charge | ROV1 = 6,19 MΩ ; ROV2 = 6,81 MΩ | 3,8118 V |
-| Seuil bas / reprise | ROK1 = 4,22 MΩ ; ROK2 = 7,87 MΩ ; ROK3 = 464 kΩ | 3,4666 V / 3,5996 V |
-| Hystérésis VBAT_OK | Même pont ROK | 133,0 mV |
+| Seuil bas / reprise | ROK1 = 4,22 MΩ ; ROK2 = 7,87 MΩ ; ROK3 = 511 kΩ | 3,4666 V / 3,6131 V |
+| Hystérésis VBAT_OK | Même pont ROK | 146,5 mV |
 | Rail RAK et module Pololu | ROUT1 = 4,99 MΩ ; ROUT2 = 7,87 MΩ | 3,1184 V |
 
-Les sommes valent respectivement 13 MΩ, 12,554 MΩ et 12,86 MΩ. **Employer des résistances de précision 0,1 % pour ces sept résistances**, pas les tolérances génériques de l’ancienne carte. ROK1 et ROK2 gardent leur valeur mais leur précision est maintenant spécifiée.
+Les sommes valent respectivement 13 MΩ, 12,601 MΩ et 12,86 MΩ. **Employer des résistances de précision 0,1 % pour ces sept résistances**, pas les tolérances génériques de l’ancienne carte. ROK1 et ROK2 gardent leur valeur mais leur précision est maintenant spécifiée.
 
 TI donne une précision globale de seuils de ±2 % avec résistances à 0,1 %. La limite de charge majorée à +2 % vaut environ 3,888 V ; avec une enveloppe conservatrice de +2,2 %, environ 3,896 V, sous 4 V. Ce calcul statique ne couvre pas les dépassements transitoires ni une mauvaise connexion du stockage.
 

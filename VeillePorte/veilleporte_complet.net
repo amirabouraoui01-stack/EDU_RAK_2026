@@ -2045,7 +2045,7 @@
 		)
 		(comp
 			(ref "ROK3")
-			(value "464k")
+			(value "511k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(description "Resistor")
 			(fields

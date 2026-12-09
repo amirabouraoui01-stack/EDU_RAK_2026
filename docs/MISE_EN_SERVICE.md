@@ -6,7 +6,7 @@ Le schéma est disponible, mais aucun prototype VeillePorte n’a encore été v
 
 ## Alimentation
 
-Confirmer la référence de la supercapacité et sa tension maximale avant branchement. Le BQ25570 est réglé pour une capacité limitée à 4 V : fin de charge vers 3,812 V, arrêt du buck vers 3,467 V, reprise vers 3,600 V, rail PWR proche de 3,118 V. J3 relie le buck au rail. Mesurer ces seuils, le rail et ses creux pendant les acquisitions et les émissions.
+Confirmer la référence de la supercapacité et sa tension maximale avant branchement. Le BQ25570 est réglé pour une capacité limitée à 4 V : fin de charge vers 3,812 V, arrêt du buck vers 3,467 V, reprise vers 3,613 V, rail PWR proche de 3,118 V. J3 relie le buck au rail. Mesurer ces seuils, le rail et ses creux pendant les acquisitions et les émissions.
 
 ## Interfaces
 

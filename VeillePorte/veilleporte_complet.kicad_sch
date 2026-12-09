@@ -4369,7 +4369,7 @@
 		)
 		(uuid "51de570d-ded2-4f71-a7d8-71f86ab72190")
 	)
-	(text "SUPERCAPA 4V MAX : OV ~3.812V ; OK bas ~3.467V / haut ~3.600V.\nSortie ~3.118V ; resistances de seuil 0.1%.\nVBAT_OK commande VOUT_EN : arret du buck si energie insuffisante.\nOptions NC et C22 conservees ; stockage et pointes a verifier sur banc."
+	(text "SUPERCAPA 4V MAX : OV ~3.812V ; OK bas ~3.467V / haut ~3.613V (hysteresis ~147mV).\nSortie ~3.118V ; resistances de seuil 0.1%.\nVBAT_OK commande VOUT_EN : arret du buck si energie insuffisante.\nOptions NC et C22 conservees ; stockage et pointes a verifier sur banc."
 		(exclude_from_sim no)
 		(at 20.32 151.13 0)
 		(effects
@@ -10903,7 +10903,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "464k"
+		(property "Value" "511k"
 			(at 215.9 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)

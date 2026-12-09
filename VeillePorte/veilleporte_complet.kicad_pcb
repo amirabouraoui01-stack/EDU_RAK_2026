@@ -8584,7 +8584,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "464k"
+		(property "Value" "511k"
 			(at 0 -1.43 180)
 			(layer "B.Fab")
 			(hide yes)

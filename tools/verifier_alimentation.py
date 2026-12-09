@@ -2,7 +2,7 @@
 import json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-text=(ROOT/'VeillePorte/veilleporte.net').read_text(encoding='utf-8')
+text=(ROOT/'VeillePorte/veilleporte_complet.net').read_text(encoding='utf-8')
 def value(ref):
     match=re.search(r'\(comp\s+\(ref "'+re.escape(ref)+r'"\).*?\(value "([^"]+)"\)',text,re.S)
     assert match,ref

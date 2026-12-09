@@ -14,7 +14,7 @@ Le RAK3172 traite les états puis transmet les transitions et les messages péri
 
 ## Énergie
 
-Le BQ25570 récupère l’énergie du panneau et alimente le rail PWR depuis le stockage. Ses résistances définissent une charge maximale nominale d’environ 3,812 V, un arrêt du buck vers 3,467 V, une reprise vers 3,600 V et un rail proche de 3,118 V. Le stockage est indiqué comme une supercapacité de 4 V maximum ; sa référence, sa capacité et son ESR restent à confirmer. Voir [les calculs et limites](ALIMENTATION.md).
+Le BQ25570 récupère l’énergie du panneau et alimente le rail PWR depuis le stockage. Ses résistances définissent une charge maximale nominale d’environ 3,812 V, un arrêt du buck vers 3,467 V, une reprise vers 3,613 V et un rail proche de 3,118 V. Le stockage est indiqué comme une supercapacité de 4 V maximum ; sa référence, sa capacité et son ESR restent à confirmer. Voir [les calculs et limites](ALIMENTATION.md).
 
 ## Limites d’état
 
