@@ -20,7 +20,7 @@
 | Directivité maximale échantillonnée | **1,94 dBi** |
 | Maillage final | **98 658 cellules**, limite de licence 100 000 |
 
-Ces résultats décrivent le **modèle d’antenne **, sur FR4 de 1,6 mm et port discret 50 Ω. Ils ne valident pas encore l’empilage quatre couches, la ligne RF, le boîtier ni la carte assemblée. La directivité est distincte du gain réalisé.
+Ces résultats décrivent le **modèle d’antenne**, sur FR4 de 1,6 mm et port discret 50 Ω. Ils ne valident pas encore l’empilage quatre couches, la ligne RF, le boîtier ni la carte assemblée. La directivité est distincte du gain réalisé.
 
 ![S11 avant et après réglage à 868 MHz](VeillePorte/exports/radio/s11_868.png)
 
@@ -29,9 +29,7 @@ Ces résultats décrivent le **modèle d’antenne **, sur FR4 de 1,6 mm et port
 [Modèle CST accordé](VeillePorte/cst/veilleporte_868_36x20_accord868.cst) · [Données et figures](VeillePorte/exports/radio/) · [Détail du réglage](docs/ANTENNE_CST.md)
 
 
-Projet d’Amira : concevoir un dispositif pédagogique qui signale l’état ouvert ou fermé d’une porte dans l’accompagnement de personnes atteintes de la maladie d’Alzheimer. Le capteur infrarouge mesure la distance à une cible fixée sur la porte. Le RAK3172 transmet l’état par LoRaWAN 868 MHz.
-
-Le système ne reconnaît personne, n’identifie pas le sens de passage et ne prouve pas qu’une personne est sortie. Il complète l’information disponible pour le personnel ; il ne remplace pas l’accompagnement humain.
+le but est  concevoir un dispositif pédagogique qui signale l’état ouvert ou fermé d’une porte dans l’accompagnement de personnes atteintes de la maladie d’Alzheimer. Le capteur infrarouge mesure la distance à une cible fixée sur la porte. Le RAK3172 transmet l’état par LoRaWAN 868 MHz.
 
 ## Fichier de conception retenu
 
