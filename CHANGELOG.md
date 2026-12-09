@@ -1,4 +1,12 @@
-# État publié — 27 octobre 2026
+# Historique de VeillePorte
+
+## 2026-12-09 — Version finale du PCB
+
+- Assemblage de tous les composants au recto sur le PCB quatre couches de 40 × 60 mm.
+- Trois fixations M2 avec perçages non métallisés de 2,2 mm.
+- ROK3 à 511 kΩ et hystérésis VBAT_OK calculée à 147 mV.
+- Vues recto-verso et modèles STEP à jour. KiCad confirme zéro violation, zéro connexion manquante et zéro écart entre le schéma et le PCB.
+
 
 ## 2026-11-30 — Accord CST à 868 MHz et report KiCad
 
