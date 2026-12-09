@@ -54,7 +54,6 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 - Antenne : géométrie réaccordée dans CST à 868 MHz et reportée dans KiCad, zone 36 × 20 mm. S11 simulé −32,3 dB à 868 MHz ; intégration réelle et prototype à valider.
 - Firmware, mesures d’autonomie et essais radio sur prototype : à réaliser.
 
-La carte routée de l’ancienne version accéléromètre n’est pas une carte VeillePorte et n’est plus présentée comme version courante. Aucun prototype n’a été validé sur banc.
 
 ## Documents du projet final
 
