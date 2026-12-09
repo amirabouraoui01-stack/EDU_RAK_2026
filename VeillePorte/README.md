@@ -30,6 +30,18 @@ Les 47 empreintes du schéma sont présentes. Le module VL53L4CD Pololu 3692 res
 
 R12, C6 et L1 conservent leurs empreintes RF 0603 ; R12 vaut 0 Ω, C6/L1 sont non montés. **C22 reste non monté**. La branche de court-circuit IFA touche sa pastille GND, avec net tie 1/2 intentionnel.
 
+### Fixations
+
+Trois trous non métallisés de Ø 2,2 mm pour vis M2. Les centres sont mesurés depuis le coin supérieur gauche du PCB en vue de dessus, avec Y vers le bas.
+
+| Trou | X (mm) | Y (mm) |
+|---|---:|---:|
+| H1 | 7,60 | 27,60 |
+| H2 | 32,80 | 25,20 |
+| H3 | 20,00 | 57,40 |
+
+Les trois centres sont hors de la zone réservée à l’antenne. Prévoir des têtes ou entretoises de diamètre maximal 4,4 mm à ces emplacements.
+
 ## Vérifications et fichiers
 
 - `pcb_drc.json` : **0 violation, 0 connexion manquante, 0 écart schéma/PCB**.
