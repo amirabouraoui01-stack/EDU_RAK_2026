@@ -20,7 +20,7 @@
 | Directivité maximale échantillonnée | **1,94 dBi** |
 | Maillage final | **98 658 cellules**, limite de licence 100 000 |
 
-Ces résultats décrivent le **modèle d’antenne simplifié**, sur FR4 de 1,6 mm et port discret 50 Ω. Ils ne valident pas encore l’empilage quatre couches, la ligne RF, le boîtier ni la carte assemblée. La directivité est distincte du gain réalisé.
+Ces résultats décrivent le **modèle d’antenne **, sur FR4 de 1,6 mm et port discret 50 Ω. Ils ne valident pas encore l’empilage quatre couches, la ligne RF, le boîtier ni la carte assemblée. La directivité est distincte du gain réalisé.
 
 ![S11 avant et après réglage à 868 MHz](VeillePorte/exports/radio/s11_868.png)
 
