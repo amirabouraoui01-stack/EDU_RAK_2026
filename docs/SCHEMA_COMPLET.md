@@ -2,9 +2,9 @@
 
 [Accueil](../README.md) · [Projet KiCad](../VeillePorte/veilleporte_complet.kicad_pro) · [Schéma](../VeillePorte/veilleporte_complet.kicad_sch) · [PDF A2](../VeillePorte/veilleporte_complet.pdf)
 
-Le seul schéma de conception actif est une page A2. Il réunit le BQ25570, le RAK3172, le connecteur du module VL53L4CD Pololu 3692, l’antenne IFA 868 MHz, UART, SWD, reset, BOOT0 et le suivi du stockage.
+Le seul schéma de conception actif est une page A2. Il réunit le BQ25570, le RAK3172, le capteur VL53L4CD intégré en I²C, l’antenne IFA 868 MHz, UART, SWD, reset, BOOT0 et le suivi du stockage.
 
-J23 est le câble vers le module, pas son brochage physique. Sa broche 5 est non connectée. Les liaisons d’alimentation, de masse, I²C, interruption, XSHUT et interfaces sont tracées dans le schéma.
+U3 est raccordé au rail PWR et au RAK3172. Le schéma indique les liaisons I²C, l’interruption GPIO1 et la commande XSHUT.
 
 ## Antenne
 

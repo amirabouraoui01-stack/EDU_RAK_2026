@@ -24,9 +24,9 @@ Les données brutes et figures sont dans [exports/radio](exports/radio/). L’ac
 | In2.Cu | Plan GND, sans piste de signal |
 | B.Cu | Liaisons et raccords |
 
-Le routage comporte 446 segments et 50 vias, dont 10 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
+Le routage comporte 567 segments et 56 vias, dont 11 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
 
-Les 42 empreintes du schéma sont placées au recto. Les trois trous de fixation sont des empreintes mécaniques. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les références des composants figurent sur la sérigraphie du recto. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
+Les 48 empreintes du schéma sont placées au recto. Les trois trous de fixation sont des empreintes mécaniques. Le VL53L4CDV0DH/1 (U3) est soudé au recto et relié directement en I²C au RAK3172. Les références des composants figurent sur la sérigraphie du recto. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
 
 ### Liaison RF et adaptation
 

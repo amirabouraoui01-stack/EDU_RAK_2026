@@ -4,7 +4,7 @@
 
 ## Détection de porte
 
-Le module Pololu 3692/VL53L4CD observe une cible fixée sur la porte depuis le cadre. J23 porte les signaux suivants : VIN, GND, SDA, SCL, NC, GPIO1 et XSHUT. J23 décrit le câble défini pour le projet, pas l’ordre physique des broches sur le module. Voir [le guide de câblage](CAPTEUR_IR.md).
+Le VL53L4CD soudé sur la carte observe une cible fixée sur la porte depuis le cadre. U3 est relié au RAK3172 par SDA, SCL, GPIO1 et XSHUT. Voir le [raccordement du capteur](CAPTEUR_IR.md).
 
 GPIO1 rejoint PA1 du RAK3172 ; XSHUT rejoint PB5 et doit être commandé bas ou haute impédance. Le mode basse consommation et la détection de disparition de cible devront être caractérisés sur banc.
 

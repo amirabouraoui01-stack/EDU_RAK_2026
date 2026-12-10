@@ -9,9 +9,15 @@
 		(date "2026-10-26")
 		(rev "0.6")
 		(company "Amira")
-		(comment 1 "Module Pololu 3692 externe ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
+		(comment 1 "VL53L4CD integre ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
 	)
 	(lib_symbols
+		(symbol "VeillePorte:VL53L4CD" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0.00 10.16 0) (effects (font (size 1 1)) )) (property "Value" "VL53L4CD" (at 0.00 7.62 0) (effects (font (size 1 1)) ))
+(property "Footprint" "Sensor_Distance:ST_VL53L1x" (at 0.00 0.00 0) (effects (font (size 1 1)) (hide yes)))
+(property "Datasheet" "https://www.st.com/resource/en/datasheet/vl53l4cd.pdf" (at 0.00 0.00 0) (effects (font (size 1 1)) (hide yes)))
+(symbol "VL53L4CD_0_1" (rectangle (start -12.7 6.35) (end 12.7 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "VL53L4CD_1_1" (pin power_in line (at -15.24 5.08 0) (length 2.54) (name "AVDDVCSEL" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin power_in line (at -15.24 2.54 0) (length 2.54) (name "AVSSVCSEL" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -15.24 0.00 0) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -2.54 0) (length 2.54) (name "GND2" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin input line (at -15.24 -5.08 0) (length 2.54) (name "XSHUT" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -7.62 0) (length 2.54) (name "GND3" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin open_collector line (at 15.24 5.08 180) (length 2.54) (name "GPIO1" (effects (font (size 1 1)))) (number "7" (effects (font (size 1 1))))) (pin no_connect line (at 15.24 2.54 180) (length 2.54) (name "DNC" (effects (font (size 1 1)))) (number "8" (effects (font (size 1 1))))) (pin bidirectional line (at 15.24 0.00 180) (length 2.54) (name "SDA" (effects (font (size 1 1)))) (number "9" (effects (font (size 1 1))))) (pin input line (at 15.24 -2.54 180) (length 2.54) (name "SCL" (effects (font (size 1 1)))) (number "10" (effects (font (size 1 1))))) (pin power_in line (at 15.24 -5.08 180) (length 2.54) (name "AVDD" (effects (font (size 1 1)))) (number "11" (effects (font (size 1 1))))) (pin power_in line (at 15.24 -7.62 180) (length 2.54) (name "GND4" (effects (font (size 1 1)))) (number "12" (effects (font (size 1 1)))))))
 		(symbol "Connector:Conn_Coaxial" (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0.254 3.048 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_Coaxial" (at 2.921 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Conn_Coaxial_0_1" (polyline (pts (xy -2.54 0) (xy -0.508 0)) (stroke (width 0) (type default)) (fill (type none))) (arc (start 1.778 0) (mid 0.222 -1.8079) (end -1.778 -0.508) (stroke (width 0.254) (type default)) (fill (type none))) (arc (start -1.778 0.508) (mid 0.2221 1.8084) (end 1.778 0) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 0 0) (radius 0.508) (stroke (width 0.2032) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -1.778)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "Conn_Coaxial_1_1" (pin passive line (at -5.08 0 0) (length 2.54) (name "In" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -5.08 90) (length 2.54) (name "Ext" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 		(symbol "Battery_Management:BQ25570"
 			(exclude_from_sim no)
@@ -4348,7 +4354,7 @@
 		)
 		(uuid "2912c454-bd76-4410-8540-d7c63931aaae")
 	)
-	(text "Les fils longs relient les fonctions. Une intersection sans point ne constitue pas une jonction.\nLes etiquettes PWR et GND repetees designent les memes rails. J23 est un cable vers le module externe.\nSupercapacite : 4 V maximum ; sortie ~3.118 V ; arret ~3.467 V / reprise ~3.600 V.\nSchema de conception : fonctionnement, autonomie, antenne et PCB restent a valider."
+	(text "Les fils longs relient les fonctions. Une intersection sans point ne constitue pas une jonction.\nLes etiquettes PWR et GND repetees designent les memes rails. Le VL53L4CD est soude sur le PCB.\nSupercapacite : 4 V maximum ; sortie ~3.118 V ; arret ~3.467 V / reprise ~3.600 V.\nSchema de conception : fonctionnement, autonomie, antenne et PCB restent a valider."
 		(exclude_from_sim no)
 		(at 20.32 181.61 0)
 		(effects
@@ -4480,17 +4486,7 @@
 		)
 		(uuid "c73f0ca6-a1fc-462e-b516-98712e89fe8f")
 	)
-	(text "J23 = brochage du cable de ce projet, PAS ordre des pastilles du module.\n1 -> VIN ; 2 -> GND ; 3 -> SDA ; 4 -> SCL ; 5 -> NON CONNECTE ; 6 -> GPIO1 ; 7 -> XSHUT.\nVerifier les noms serigraphies sur le module avant branchement.\nVDD du module reste non connecte ; ne jamais le relier a PWR."
-		(exclude_from_sim no)
-		(at 30.48 316.23 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left top)
-		)
-		(uuid "d200bce6-fb72-4a0a-b90c-b90189530f43")
-	)
+
 	(text "I2C : adaptation et resistances de rappel deja presentes sur le module.\nPas de R12/R13 externes sur cette revision. Adresse I2C 7 bits : 0x29.\nGPIO1 2.8V -> PA1 directement ; Q1 et R14 supprimes.\nGPIO1 est rappele sur le module : PA1 en entree sans rappel interne.\nXSHUT -> PB5 : sortie drain ouvert, niveau bas ou haute impedance uniquement.\nNe pas activer de rappel interne a PWR sur XSHUT.\nLaisser le module alimente pendant son mode autonome ULP ; XSHUT bas l arrete."
 		(exclude_from_sim no)
 		(at 30.48 350.52 0)
@@ -4535,7 +4531,7 @@
 		)
 		(uuid "f7175606-d441-4f9d-ac94-c5ec598f44e8")
 	)
-	(text "04  DETECTION IR - MODULE EXTERNE POLOLU 3692"
+	(text "04  DETECTION IR - VL53L4CD SUR PCB"
 		(exclude_from_sim no)
 		(at 30.48 227.33 0)
 		(effects
@@ -4788,10 +4784,7 @@
 		(at 406.4 72.39)
 		(uuid "12153239-fe37-4d85-a962-0326725bf06f")
 	)
-	(no_connect
-		(at 69.85 278.13)
-		(uuid "534cca55-dc08-4ccd-8763-c1b209fba859")
-	)
+
 	(no_connect
 		(at 365.76 74.93)
 		(uuid "55260e40-f11e-45a0-b24a-95de5cae3202")
@@ -4900,16 +4893,7 @@
 		)
 		(uuid "03ae85b8-7f7b-491c-8e6b-9c72dc30bfb1")
 	)
-	(wire
-		(pts
-			(xy 575.31 220.98) (xy 40.64 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03cc7c61-703f-43f3-ad73-cf996be80891")
-	)
+
 	(wire
 		(pts
 			(xy 207.01 92.71) (xy 207.01 107.95)
@@ -4930,16 +4914,7 @@
 		)
 		(uuid "050d7c4d-4fef-4d18-a088-fc7842d34418")
 	)
-	(wire
-		(pts
-			(xy 40.64 280.67) (xy 69.85 280.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0738413d-97b4-4cab-839b-db84d1721345")
-	)
+
 	(wire
 		(pts
 			(xy 238.76 106.68) (xy 238.76 107.95)
@@ -4959,16 +4934,6 @@
 			(type default)
 		)
 		(uuid "0786d02c-04f4-4f0d-9e44-17ff4280af02")
-	)
-	(wire
-		(pts
-			(xy 45.72 215.9) (xy 45.72 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c432ad7-8a1b-4bb9-b858-70c541ec34fa")
 	)
 	(wire
 		(pts
@@ -5059,16 +5024,6 @@
 			(type default)
 		)
 		(uuid "16a62fc2-88cb-4279-b713-b3a12500eba6")
-	)
-	(wire
-		(pts
-			(xy 33.02 203.2) (xy 33.02 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16e5319c-ac2a-4553-89d1-a4583f82d6da")
 	)
 	(wire
 		(pts
@@ -5304,16 +5259,6 @@
 	)
 	(wire
 		(pts
-			(xy 13.97 200.66) (xy 13.97 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3726da46-1364-45b3-9a8d-ac8461be22a9")
-	)
-	(wire
-		(pts
 			(xy 137.16 99.06) (xy 144.78 99.06)
 		)
 		(stroke
@@ -5322,16 +5267,7 @@
 		)
 		(uuid "3a343d0b-6b3c-4ad2-a19e-0ea565dd4977")
 	)
-	(wire
-		(pts
-			(xy 572.77 218.44) (xy 43.18 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bdd54f1-6cc0-4a69-9eca-d0e81e098a55")
-	)
+
 
 	(wire
 		(pts
@@ -5435,26 +5371,7 @@
 		)
 		(uuid "49f1e70a-8d1a-4d78-8c2c-e8c62f5e7951")
 	)
-	(wire
-		(pts
-			(xy 406.4 87.63) (xy 570.23 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b2dd80c-1566-478d-a88f-7ab1b70c7e0b")
-	)
-	(wire
-		(pts
-			(xy 270.51 203.2) (xy 33.02 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b882881-bd45-4208-8b7a-f9cf34cf323c")
-	)
+
 
 	(wire
 		(pts
@@ -5556,16 +5473,7 @@
 		)
 		(uuid "5dfe2231-2f57-4d24-b95a-95fb5e9dd2bc")
 	)
-	(wire
-		(pts
-			(xy 45.72 273.05) (xy 69.85 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e75fd33-fbfe-4eb1-92e5-ff5244f46308")
-	)
+
 	(wire
 		(pts
 			(xy 180.34 100.33) (xy 180.34 102.87)
@@ -5698,16 +5606,7 @@
 		)
 		(uuid "74501d28-5d30-4152-a8c6-5ddd89b92424")
 	)
-	(wire
-		(pts
-			(xy 355.6 67.31) (xy 365.76 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "755af262-0bfa-46d8-b003-7b94e85e70fe")
-	)
+
 	(wire
 		(pts
 			(xy 52.07 80.01) (xy 52.07 76.2)
@@ -5720,16 +5619,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 223.52) (xy 38.1 283.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "757c0580-193c-4c81-a2cc-71e77df89e56")
-	)
-	(wire
-		(pts
 			(xy 144.78 80.01) (xy 144.78 78.74)
 		)
 		(stroke
@@ -5738,16 +5627,7 @@
 		)
 		(uuid "75ce99d2-7b0f-43b4-9322-354cf53835bf")
 	)
-	(wire
-		(pts
-			(xy 406.4 62.23) (xy 575.31 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "785a66a1-f6c9-4f14-8295-be0d2625525e")
-	)
+
 	(wire
 		(pts
 			(xy 443.23 110.49) (xy 476.25 110.49)
@@ -5808,16 +5688,7 @@
 		)
 		(uuid "806163b2-a817-4fa0-94d5-1c33df5faae5")
 	)
-	(wire
-		(pts
-			(xy 575.31 62.23) (xy 575.31 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80b02616-a400-43e1-a196-119f3c8691d0")
-	)
+
 	(wire
 		(pts
 			(xy 440.69 67.31) (xy 440.69 80.01)
@@ -5869,16 +5740,6 @@
 			(type default)
 		)
 		(uuid "85b88f65-ea2c-4e3f-a09c-8fef7070253a")
-	)
-	(wire
-		(pts
-			(xy 43.18 218.44) (xy 43.18 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "876b7b78-6c51-4b41-ba9c-e3e26c67aa61")
 	)
 	(wire
 		(pts
@@ -5940,16 +5801,7 @@
 		)
 		(uuid "90b0cf69-6647-43f1-a9ad-7e8e97788600")
 	)
-	(wire
-		(pts
-			(xy 13.97 270.51) (xy 69.85 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92a8cc77-05d8-41eb-8316-418d4602fda7")
-	)
+
 	(wire
 		(pts
 			(xy 443.23 144.78) (xy 450.85 144.78)
@@ -6101,16 +5953,7 @@
 		)
 		(uuid "ab9139f8-1254-46c0-90cf-eb81141d4ddf")
 	)
-	(wire
-		(pts
-			(xy 43.18 275.59) (xy 69.85 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae5ce600-77a4-4906-bdfe-d022a6536112")
-	)
+
 	(wire
 		(pts
 			(xy 185.42 107.95) (xy 190.5 107.95)
@@ -6131,16 +5974,7 @@
 		)
 		(uuid "b70a3a68-45c5-47ae-a6a0-3968cb5f46a2")
 	)
-	(wire
-		(pts
-			(xy 570.23 87.63) (xy 570.23 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba40477d-9276-4dba-b5f5-217bb99498a6")
-	)
+
 	(wire
 		(pts
 			(xy 66.04 87.63) (xy 66.04 90.17)
@@ -6151,16 +5985,7 @@
 		)
 		(uuid "bb944774-3f5e-4652-a1dd-4433beaba1bc")
 	)
-	(wire
-		(pts
-			(xy 33.02 267.97) (xy 69.85 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd3db454-cf27-4d70-8427-ea72148b7b1b")
-	)
+
 	(wire
 		(pts
 			(xy 231.14 87.63) (xy 231.14 107.95)
@@ -6191,26 +6016,7 @@
 		)
 		(uuid "c56aa853-3e02-4c40-abb9-c4ff6ee237c7")
 	)
-	(wire
-		(pts
-			(xy 38.1 283.21) (xy 69.85 283.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6a5315d-90c6-49ae-8298-7d3663ef6cc0")
-	)
-	(wire
-		(pts
-			(xy 270.51 72.39) (xy 270.51 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7986da5-7249-4249-bbd4-152ec5533382")
-	)
+
 (wire (pts (xy 406.4 52.07) (xy 420.37 52.07)) (stroke (width 0) (type default)) (uuid "a42d7ed4-8cd1-4de0-8a5a-b6eff16ca738"))
 (wire (pts (xy 427.99 52.07) (xy 467.36 52.07)) (stroke (width 0) (type default)) (uuid "32db526d-7268-4b5a-8cd5-4f905e6c83bf"))
 	(wire
@@ -6273,16 +6079,7 @@
 		)
 		(uuid "cb3e5193-72ec-476b-915a-14ad4da09959")
 	)
-	(wire
-		(pts
-			(xy 406.4 90.17) (xy 572.77 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cba6f372-be01-4fd4-bcfe-ee5d7ca9e434")
-	)
+
 	(wire
 		(pts
 			(xy 218.44 78.74) (xy 228.6 78.74)
@@ -6293,16 +6090,7 @@
 		)
 		(uuid "cbafa772-3907-40c8-904a-43a751214156")
 	)
-	(wire
-		(pts
-			(xy 572.77 90.17) (xy 572.77 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc67802c-56f0-49e3-83ca-5a0f8e8bbac5")
-	)
+
 	(wire
 		(pts
 			(xy 349.25 54.61) (xy 349.25 133.35)
@@ -6355,26 +6143,7 @@
 		)
 		(uuid "d5802423-ae0f-47f1-a089-7f1661e118ac")
 	)
-	(wire
-		(pts
-			(xy 355.6 223.52) (xy 38.1 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d605abde-9e29-4ce0-9677-af262ae6a15a")
-	)
-	(wire
-		(pts
-			(xy 40.64 220.98) (xy 40.64 280.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6126265-d3f3-4a1b-9bd2-570beb5b656c")
-	)
+
 	(wire
 		(pts
 			(xy 81.28 88.9) (xy 81.28 91.44)
@@ -6445,16 +6214,7 @@
 		)
 		(uuid "df78a5e2-69aa-4786-be12-580e19e765aa")
 	)
-	(wire
-		(pts
-			(xy 355.6 67.31) (xy 355.6 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfe9dfd7-154b-44cf-b5ca-37829227a2ab")
-	)
+
 	(wire
 		(pts
 			(xy 228.6 81.28) (xy 228.6 78.74)
@@ -6616,16 +6376,7 @@
 		)
 		(uuid "f1842878-4768-4d9d-876e-0c3c6bb90b42")
 	)
-	(wire
-		(pts
-			(xy 570.23 215.9) (xy 45.72 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6f910a0-f314-4936-9653-430876eb5e38")
-	)
+
 	(wire
 		(pts
 			(xy 386.08 13.97) (xy 386.08 46.99)
@@ -7110,28 +6861,7 @@
 			)
 		)
 	)
-	(global_label "IR_INT"
-		(shape input)
-		(at 62.23 280.67 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "24792924-d886-4277-8514-b9b37a46f5ba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
+
 	(global_label "GND"
 		(shape bidirectional)
 		(at 154.94 287.02 0)
@@ -7176,28 +6906,7 @@
 			)
 		)
 	)
-	(global_label "I2C_SDA"
-		(shape bidirectional)
-		(at 62.23 273.05 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "2f9b8992-ef7f-433c-bb6b-a750b890911e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
+
 	(global_label "GND"
 		(shape bidirectional)
 		(at 450.85 144.78 0)
@@ -7374,28 +7083,7 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 62.23 270.51 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "83d696ca-5566-47aa-bc48-f1741fc9ae7c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
+
 	(global_label "GND"
 		(shape passive)
 		(at 137.16 82.55 180)
@@ -7640,28 +7328,7 @@
 			)
 		)
 	)
-	(global_label "PWR"
-		(shape bidirectional)
-		(at 62.23 267.97 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "d81d126e-21d9-4f63-b336-fd08a8cbda46")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
+
 	(global_label "VBAT_OK_3V3"
 		(shape bidirectional)
 		(at 515.62 140.97 0)
@@ -7684,28 +7351,7 @@
 			)
 		)
 	)
-	(global_label "IR_XSHUT"
-		(shape bidirectional)
-		(at 62.23 283.21 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "df99a592-302f-4322-9c82-bbfa50378b4e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 283.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
+
 	(global_label "GND"
 		(shape bidirectional)
 		(at 340.36 71.12 0)
@@ -7774,28 +7420,7 @@
 			)
 		)
 	)
-	(global_label "I2C_SCL"
-		(shape bidirectional)
-		(at 62.23 275.59 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "e902ce29-ca6f-4afe-a04c-7e50018e04e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
+
 	(global_label "VBAT_OK_3V3"
 		(shape bidirectional)
 		(at 515.62 148.59 0)
@@ -9384,103 +9009,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x07")
-		(at 74.93 275.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59fad187-9506-49bd-b72a-0bf357ba41c3")
-		(property "Reference" "J23"
-			(at 69.85 260.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "CABLE MODULE VL53L4CD"
-			(at 69.85 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical"
-			(at 69.85 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.pololu.com/product/3692"
-			(at 69.85 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 275.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "beac3ec4-1b10-4b0e-b8ed-8ec60cd655c3")
-		)
-		(pin "2"
-			(uuid "3a03eb0a-1897-4eed-b631-bfd9f23c3bbe")
-		)
-		(pin "3"
-			(uuid "d3c30023-08d2-454a-9b32-3cddd8fc56d7")
-		)
-		(pin "4"
-			(uuid "ecc6c027-8e25-4711-b978-827731195397")
-		)
-		(pin "5"
-			(uuid "ac74cf4e-e38a-4376-9097-43805b95dbce")
-		)
-		(pin "6"
-			(uuid "ae075e8a-01dd-4cc9-a30c-14a601259ae7")
-		)
-		(pin "7"
-			(uuid "b533962d-d345-493d-b4bb-3819bdf2793d")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "J23")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "VeillePorte:Antenna_868MHz")
 		(at 527.05 35.56 0)
@@ -9605,7 +9134,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.pololu.com/product/3692"
+		(property "Datasheet" ""
 			(at 149.86 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -11052,7 +10581,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.pololu.com/product/3692"
+		(property "Datasheet" ""
 			(at 433.07 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -12172,7 +11701,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.pololu.com/product/3692"
+		(property "Datasheet" ""
 			(at 115.57 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -13283,4 +12812,63 @@
 (wire (pts (xy 448.31 24.13) (xy 454.66 24.13)) (stroke (width 0) (type default)) (uuid "dd9c5389-a83a-4d06-a03e-630c04919ccb"))(label "RF_SRC" (at 448.31 24.13 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0cbe755c-15ec-4985-81dc-7b36572e7ecf"))(symbol (lib_id "power:GND") (at 459.74 29.21 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a73bff99-ca30-420b-a7d9-b223d630052e") (property "Reference" "#PWR0999" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 459.74 31.75 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "302e3bc7-c6ac-4efb-b5b3-307fd1d0b317")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "#PWR0999") (unit 1)))))
 (symbol (lib_id "VeillePorte:R") (at 424.18 52.07 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "fcf29aa3-3008-4e23-92b3-a7a870aef9ab") (property "Reference" "R13" (at 424.18 48.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Value" "0R" (at 424.18 55.88 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 424.18 52.07 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Datasheet" "" (at 424.18 52.07 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Description" "" (at 424.18 52.07 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b42a7904-41ac-4ecf-b406-a67e3bf446bb")) (pin "2" (uuid "896958ac-88ef-478e-b335-c2f966e2d433")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R13") (unit 1)))))
 (label "RF_RAK" (at 406.4 52.07 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a6e8eeed-96f9-43b2-b680-27db772f2954"))
+
+(symbol (lib_id "VeillePorte:VL53L4CD") (at 104.14 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0b0ba114-290f-42f1-81a6-bf35ecd86105") (property "Reference" "U3" (at 107.95 278.13 0) (effects (font (size 1 1)) )) (property "Value" "VL53L4CDV0DH/1" (at 107.95 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Sensor_Distance:ST_VL53L1x" (at 104.14 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "7fefb0fc-9190-4c5e-9ddc-280129115c38")) (pin "2" (uuid "d51d37bd-2676-4633-b79b-a03b64755047")) (pin "3" (uuid "91ebb5aa-f941-4564-8364-82081af2feca")) (pin "4" (uuid "9924eeee-7833-4b2c-818b-fdda6519d618")) (pin "5" (uuid "646802f4-bfd6-470a-83bd-a27f773a335f")) (pin "6" (uuid "8d063517-395c-4354-9b53-9f9482657d0a")) (pin "7" (uuid "4e341ea3-1f91-4537-8497-4651a4599a4f")) (pin "8" (uuid "ba12ce96-f324-47ee-8313-0b3f21e2f4d2")) (pin "9" (uuid "645e30be-a8fa-4ae9-a09c-9a3d12cccede")) (pin "10" (uuid "bb58f893-694d-44f6-80bf-28c5abd53a61")) (pin "11" (uuid "771386c5-61f3-48c6-9704-7ef1e67fafc3")) (pin "12" (uuid "a891e7e3-b1eb-425a-938f-4649204cae48")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "U3") (unit 1)))))
+(wire (pts (xy 88.90 275.59) (xy 83.82 275.59)) (stroke (width 0) (type default)) (uuid "86c18ef5-fcfb-4e2d-b5d9-441fc3b53bd0"))
+(global_label "PWR" (shape passive) (at 83.82 275.59 0) (effects (font (size 1 1)) (justify right)) (uuid "2e00f65a-8290-4da7-92a8-d5726383f23c"))
+(wire (pts (xy 88.90 278.13) (xy 83.82 278.13)) (stroke (width 0) (type default)) (uuid "01d1822f-8b56-4e6d-bef4-a2396f815d29"))
+(global_label "GND" (shape passive) (at 83.82 278.13 0) (effects (font (size 1 1)) (justify right)) (uuid "41831d7a-e06b-4ce7-bbf3-00770552ffbf"))
+(wire (pts (xy 88.90 280.67) (xy 83.82 280.67)) (stroke (width 0) (type default)) (uuid "560c8552-352f-4f24-9bca-cd34e162730e"))
+(global_label "GND" (shape passive) (at 83.82 280.67 0) (effects (font (size 1 1)) (justify right)) (uuid "edd6f8ce-4882-4f41-8675-753552712eff"))
+(wire (pts (xy 88.90 283.21) (xy 83.82 283.21)) (stroke (width 0) (type default)) (uuid "f2702369-e4fc-4954-a509-aed35210e206"))
+(global_label "GND" (shape passive) (at 83.82 283.21 0) (effects (font (size 1 1)) (justify right)) (uuid "0d89675e-4683-4aa9-aa1d-71ba5ec17134"))
+(wire (pts (xy 88.90 285.75) (xy 83.82 285.75)) (stroke (width 0) (type default)) (uuid "038c86c8-5748-441e-907e-d384ed9b01d8"))
+(global_label "IR_XSHUT" (shape passive) (at 83.82 285.75 0) (effects (font (size 1 1)) (justify right)) (uuid "babbf51d-93fc-4536-be7f-e4bd05643da6"))
+(wire (pts (xy 88.90 288.29) (xy 83.82 288.29)) (stroke (width 0) (type default)) (uuid "a5fc7ee8-92b0-47d3-ab9f-35c32350d99d"))
+(global_label "GND" (shape passive) (at 83.82 288.29 0) (effects (font (size 1 1)) (justify right)) (uuid "54daa364-b9b1-4aee-8ef1-72c59248ff80"))
+(wire (pts (xy 119.38 275.59) (xy 124.46 275.59)) (stroke (width 0) (type default)) (uuid "7a06376c-a429-481b-866c-9d2d4cdc043b"))
+(global_label "IR_INT" (shape passive) (at 124.46 275.59 180) (effects (font (size 1 1)) (justify left)) (uuid "e1146150-1c5d-4ae7-b81d-3e9c9a28ec68"))
+(no_connect (at 119.38 278.13) (uuid "c8435f96-4507-431c-8a9d-897292d5ed05"))
+(wire (pts (xy 119.38 280.67) (xy 124.46 280.67)) (stroke (width 0) (type default)) (uuid "87753dff-2e6d-48d9-82ab-ba9c9cd29c95"))
+(global_label "I2C_SDA" (shape passive) (at 124.46 280.67 180) (effects (font (size 1 1)) (justify left)) (uuid "ad1650c2-f890-43a6-9476-8b488d2357c9"))
+(wire (pts (xy 119.38 283.21) (xy 124.46 283.21)) (stroke (width 0) (type default)) (uuid "f00e313d-4620-47d0-8260-b3f3601dba20"))
+(global_label "I2C_SCL" (shape passive) (at 124.46 283.21 180) (effects (font (size 1 1)) (justify left)) (uuid "cb0584c1-fe35-4d38-8f4a-3833ebd7c703"))
+(wire (pts (xy 119.38 285.75) (xy 124.46 285.75)) (stroke (width 0) (type default)) (uuid "6cc8cd2d-08e6-42ee-9d7f-5cd5d1015ccb"))
+(global_label "PWR" (shape passive) (at 124.46 285.75 180) (effects (font (size 1 1)) (justify left)) (uuid "6fb75c9c-7228-4302-8dcc-701caf31e228"))
+(wire (pts (xy 119.38 288.29) (xy 124.46 288.29)) (stroke (width 0) (type default)) (uuid "0d8517e5-c6ba-4d40-afb4-0e66e2be92b4"))
+(global_label "GND" (shape passive) (at 124.46 288.29 180) (effects (font (size 1 1)) (justify left)) (uuid "8fac9eb8-c0f7-4c09-b494-a4ae5e3aa113"))
+(symbol (lib_id "Device:R") (at 147.32 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "352a860e-6d60-452e-b89e-ae79552a7cfb") (property "Reference" "R14" (at 151.13 278.13 0) (effects (font (size 1 1)) )) (property "Value" "3.6k" (at 151.13 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 147.32 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "60c685bc-5fd1-4170-aec8-a01bf54fa16c")) (pin "2" (uuid "31930f77-eeb5-40d1-81d7-21ee5a62443c")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R14") (unit 1)))))
+(wire (pts (xy 147.32 276.86) (xy 147.32 274.32)) (stroke (width 0) (type default)) (uuid "3f3d1296-1ed9-4558-9e4c-1803414c96ff"))
+(global_label "PWR" (shape passive) (at 147.32 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "27677541-eeff-417a-b510-ee9b91a314b4"))
+(wire (pts (xy 147.32 284.48) (xy 147.32 287.02)) (stroke (width 0) (type default)) (uuid "7c56e9da-d605-439f-afb7-4d9bd2d87fd7"))
+(global_label "I2C_SDA" (shape passive) (at 147.32 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "92430691-3f26-45a9-9570-cb934d82e157"))
+(symbol (lib_id "Device:R") (at 167.64 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "27a5b06e-8c43-4922-a703-9021e1557c13") (property "Reference" "R15" (at 171.45 278.13 0) (effects (font (size 1 1)) )) (property "Value" "3.6k" (at 171.45 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 167.64 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "f31aeed0-ca57-4fcb-a735-19822e36e7cb")) (pin "2" (uuid "0da0f1ad-298c-4abd-a612-4cffbc7fe568")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R15") (unit 1)))))
+(wire (pts (xy 167.64 276.86) (xy 167.64 274.32)) (stroke (width 0) (type default)) (uuid "af2d5337-7d58-4b16-b610-05832bf4f900"))
+(global_label "PWR" (shape passive) (at 167.64 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "e5aa422c-e390-44f6-9932-3bf4dac1b59d"))
+(wire (pts (xy 167.64 284.48) (xy 167.64 287.02)) (stroke (width 0) (type default)) (uuid "808c4e30-188a-4eb4-9992-59b7942bfce7"))
+(global_label "I2C_SCL" (shape passive) (at 167.64 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "fd57cf85-6300-49bd-add7-a0d676019469"))
+(symbol (lib_id "Device:R") (at 187.95999999999998 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "240ad175-2169-4f77-9fcb-2800f0c251d8") (property "Reference" "R16" (at 191.77 278.13 0) (effects (font (size 1 1)) )) (property "Value" "10k" (at 191.77 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 187.96 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "aacf9cc9-c39f-4896-926b-83574e35e8ed")) (pin "2" (uuid "1565d6b1-cd72-4a07-9ceb-7b9072243181")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R16") (unit 1)))))
+(wire (pts (xy 187.96 276.86) (xy 187.96 274.32)) (stroke (width 0) (type default)) (uuid "98b8eac9-3174-4975-81bf-30f2d7e8d445"))
+(global_label "PWR" (shape passive) (at 187.96 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "56a6f9f0-454a-4dd7-9fd5-62bbc2263e44"))
+(wire (pts (xy 187.96 284.48) (xy 187.96 287.02)) (stroke (width 0) (type default)) (uuid "5cd4f572-c62b-4539-8e26-4d762675be63"))
+(global_label "IR_XSHUT" (shape passive) (at 187.96 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "581e02e7-a5e8-4070-be57-0a50063fdbbb"))
+(symbol (lib_id "Device:R") (at 208.28 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "58d71729-590a-4d8b-bad4-cc6677fc80b2") (property "Reference" "R17" (at 212.09 278.13 0) (effects (font (size 1 1)) )) (property "Value" "10k" (at 212.09 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 208.28 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "db3465cd-2d30-4439-91df-ba4547e1c440")) (pin "2" (uuid "2936c542-a5ee-4d87-8ff1-7541f64246fe")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R17") (unit 1)))))
+(wire (pts (xy 208.28 276.86) (xy 208.28 274.32)) (stroke (width 0) (type default)) (uuid "2a850ffc-8794-4f36-a5e4-fe2a902dc317"))
+(global_label "PWR" (shape passive) (at 208.28 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "8e60f2cf-2761-4632-9241-85f1001e816f"))
+(wire (pts (xy 208.28 284.48) (xy 208.28 287.02)) (stroke (width 0) (type default)) (uuid "d3dca032-3840-4982-8206-a808dc68ce0b"))
+(global_label "IR_INT" (shape passive) (at 208.28 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "02870c60-3f6f-4929-b7a9-b50082e96e4e"))
+(symbol (lib_id "Device:C") (at 228.6 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "eec5f0fb-ad5a-4b8a-b057-7e553ea07c65") (property "Reference" "C23" (at 232.41 278.13 0) (effects (font (size 1 1)) )) (property "Value" "100nF" (at 232.41 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 228.60 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "d6f82cb6-c7e7-4e84-b7ec-220fe52b8b5d")) (pin "2" (uuid "6ae2e291-69d0-464f-ac2f-4da46329a16d")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "C23") (unit 1)))))
+(wire (pts (xy 228.60 276.86) (xy 228.60 274.32)) (stroke (width 0) (type default)) (uuid "8a84ae32-60c4-47d8-9637-1fe8d7c389ee"))
+(global_label "PWR" (shape passive) (at 228.60 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "57647b0c-222a-40ed-acd4-2c27abdf4564"))
+(wire (pts (xy 228.60 284.48) (xy 228.60 287.02)) (stroke (width 0) (type default)) (uuid "72df7dc1-dae7-40e6-bcee-f95880c365c8"))
+(global_label "GND" (shape passive) (at 228.60 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "2e7d6695-5801-462a-b246-db584ab1f88a"))
+(symbol (lib_id "Device:C") (at 248.92 280.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "009feb9e-c43d-41d6-bcde-48895960af05") (property "Reference" "C24" (at 252.73 278.13 0) (effects (font (size 1 1)) )) (property "Value" "4.7uF" (at 252.73 280.67 0) (effects (font (size 1 1)) )) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 248.92 280.67 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "22eb1b36-0ed7-49e7-9373-0ebe57bdb8f5")) (pin "2" (uuid "c9e50d38-c3f4-4fa1-9b65-a5854a67587c")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "C24") (unit 1)))))
+(wire (pts (xy 248.92 276.86) (xy 248.92 274.32)) (stroke (width 0) (type default)) (uuid "192cbcb3-701f-4143-a118-8b14cbac7c3d"))
+(global_label "PWR" (shape passive) (at 248.92 274.32 0) (effects (font (size 1 1)) (justify right)) (uuid "0cef2b22-e8f6-414e-b1ad-d56aea8b8d79"))
+(wire (pts (xy 248.92 284.48) (xy 248.92 287.02)) (stroke (width 0) (type default)) (uuid "f0a5eafd-bed2-4360-b394-e59f6bd981b8"))
+(global_label "GND" (shape passive) (at 248.92 287.02 0) (effects (font (size 1 1)) (justify right)) (uuid "f08f0c3a-f427-4a80-ba2a-2ee0e7cfb474"))
+(wire (pts (xy 406.4 87.63) (xy 414.02 87.63)) (stroke (width 0) (type default)) (uuid "e21bd4cd-a722-4271-9b67-b8d6b314ee80"))
+(wire (pts (xy 365.76 67.31) (xy 358.14 67.31)) (stroke (width 0) (type default)) (uuid "09d2dc39-0302-4ded-80ff-a3ed01f7d125"))
+(wire (pts (xy 406.4 62.23) (xy 414.02 62.23)) (stroke (width 0) (type default)) (uuid "55cb2e11-8a80-4edd-a5b9-d53d15740da5"))
+(wire (pts (xy 406.4 90.17) (xy 414.02 90.17)) (stroke (width 0) (type default)) (uuid "aa4f9fc2-2900-4106-8771-dcf4a19a9d32"))
 )

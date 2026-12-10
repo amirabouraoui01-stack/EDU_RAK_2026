@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\amira\\Desktop\\projet_kicad\\EDU_RAK_2026\\VeillePorte\\veilleporte_complet.kicad_sch")
-		(date "2026-12-10T19:31:58")
+		(date "2026-12-10T22:01:46")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -16,7 +16,7 @@
 				(source "veilleporte_complet.kicad_sch")
 				(comment
 					(number "1")
-					(value "Module Pololu 3692 externe ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
+					(value "VL53L4CD integre ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
 				)
 				(comment
 					(number "2")
@@ -171,12 +171,12 @@
 			(ref "C6")
 			(value "DNP")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.pololu.com/product/3692")
 			(fields
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.pololu.com/product/3692")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description")
 				)
@@ -390,12 +390,12 @@
 			(ref "C11")
 			(value "100nF")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.pololu.com/product/3692")
 			(fields
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.pololu.com/product/3692")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description")
 				)
@@ -444,12 +444,12 @@
 			(ref "C13")
 			(value "10uF")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.pololu.com/product/3692")
 			(fields
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.pololu.com/product/3692")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description")
 				)
@@ -544,6 +544,114 @@
 				(tstamps "/")
 			)
 			(tstamps "43efa471-c42c-4d6b-8688-e22dd5948954")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eec5f0fb-ad5a-4b8a-b057-7e553ea07c65")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "4.7uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "009feb9e-c43d-41d6-bcde-48895960af05")
 			(units
 				(unit
 					(name "A")
@@ -1282,75 +1390,6 @@
 			)
 		)
 		(comp
-			(ref "J23")
-			(value "CABLE MODULE VL53L4CD")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical")
-			(datasheet "https://www.pololu.com/product/3692")
-			(fields
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical")
-				(field
-					(name "Datasheet") "https://www.pololu.com/product/3692")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x07")
-				(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "59fad187-9506-49bd-b72a-0bf357ba41c3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "J24")
 			(value "U.FL-R-SMT-1")
 			(footprint "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
@@ -1891,6 +1930,222 @@
 				(tstamps "/")
 			)
 			(tstamps "fcf29aa3-3008-4e23-92b3-a7a870aef9ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "3.6k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "352a860e-6d60-452e-b89e-ae79552a7cfb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "3.6k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "27a5b06e-8c43-4922-a703-9021e1557c13")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "240ad175-2169-4f77-9fcb-2800f0c251d8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "58d71729-590a-4d8b-bad4-cc6677fc80b2")
 			(units
 				(unit
 					(name "A")
@@ -2674,6 +2929,82 @@
 				)
 			)
 		)
+		(comp
+			(ref "U3")
+			(value "VL53L4CDV0DH/1")
+			(footprint "Sensor_Distance:ST_VL53L1x")
+			(fields
+				(field
+					(name "Footprint") "Sensor_Distance:ST_VL53L1x")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "VeillePorte")
+				(part "VL53L4CD")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0b0ba114-290f-42f1-81a6-bf35ecd86105")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
 	)
 	(groups)
 	(variants)
@@ -2949,65 +3280,6 @@
 				(pin
 					(num "2")
 					(name "Pin_2")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Connector_Generic")
-			(part "Conn_01x07")
-			(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			(footprints
-				(fp "Connector*:*_1x??_*")
-			)
-			(fields
-				(field
-					(name "Reference") "J")
-				(field
-					(name "Value") "Conn_01x07")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "Pin_1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "Pin_2")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "Pin_3")
-					(type "passive")
-				)
-				(pin
-					(num "4")
-					(name "Pin_4")
-					(type "passive")
-				)
-				(pin
-					(num "5")
-					(name "Pin_5")
-					(type "passive")
-				)
-				(pin
-					(num "6")
-					(name "Pin_6")
-					(type "passive")
-				)
-				(pin
-					(num "7")
-					(name "Pin_7")
 					(type "passive")
 				)
 			)
@@ -3544,6 +3816,86 @@
 				)
 			)
 		)
+		(libpart
+			(lib "VeillePorte")
+			(part "VL53L4CD")
+			(docs "https://www.st.com/resource/en/datasheet/vl53l4cd.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "VL53L4CD")
+				(field
+					(name "Footprint") "Sensor_Distance:ST_VL53L1x")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/vl53l4cd.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "AVDDVCSEL")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "AVSSVCSEL")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "GND2")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "XSHUT")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "GND3")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "GPIO1")
+					(type "open_collector")
+				)
+				(pin
+					(num "8")
+					(name "DNC")
+					(type "no_connect")
+				)
+				(pin
+					(num "9")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "SCL")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "AVDD")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "GND4")
+					(type "power_in")
+				)
+			)
+		)
 	)
 	(libraries
 		(library
@@ -3553,10 +3905,6 @@
 		(library
 			(logical "Connector")
 			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
-		)
-		(library
-			(logical "Connector_Generic")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
 		)
 		(library
 			(logical "Device")
@@ -3805,6 +4153,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C6")
 				(pin "2")
 				(pintype "passive")
@@ -3869,12 +4227,6 @@
 			)
 			(node
 				(ref "J22")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J23")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
@@ -3987,15 +4339,44 @@
 				(pinfunction "VSS_9")
 				(pintype "passive")
 			)
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "GND4_12")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "AVSSVCSEL_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "GND2_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "GND3_6")
+				(pintype "power_in")
+			)
 		)
 		(net
 			(code "12")
 			(name "I2C_SCL")
 			(class "Default")
 			(node
-				(ref "J23")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(ref "R15")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -4004,15 +4385,20 @@
 				(pinfunction "PA12/SCL_9")
 				(pintype "bidirectional")
 			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "SCL_10")
+				(pintype "input")
+			)
 		)
 		(net
 			(code "13")
 			(name "I2C_SDA")
 			(class "Default")
 			(node
-				(ref "J23")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(ref "R14")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -4021,15 +4407,20 @@
 				(pinfunction "PA11/SDA_10")
 				(pintype "bidirectional")
 			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "SDA_9")
+				(pintype "bidirectional")
+			)
 		)
 		(net
 			(code "14")
 			(name "IR_INT")
 			(class "Default")
 			(node
-				(ref "J23")
-				(pin "6")
-				(pinfunction "Pin_6_6")
+				(ref "R17")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -4038,15 +4429,20 @@
 				(pinfunction "PA1_6")
 				(pintype "bidirectional")
 			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "GPIO1_7")
+				(pintype "open_collector")
+			)
 		)
 		(net
 			(code "15")
 			(name "IR_XSHUT")
 			(class "Default")
 			(node
-				(ref "J23")
-				(pin "7")
-				(pinfunction "Pin_7_7")
+				(ref "R16")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -4054,6 +4450,12 @@
 				(pin "30")
 				(pinfunction "PB5_30")
 				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "XSHUT_5")
+				(pintype "input")
 			)
 		)
 		(net
@@ -4342,6 +4744,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "C8")
 				(pin "1")
 				(pintype "passive")
@@ -4364,12 +4776,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J23")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J3")
 				(pin "2")
 				(pinfunction "Pin_2_2")
@@ -4381,9 +4787,41 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U1")
 				(pin "24")
 				(pinfunction "VDD_24")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "AVDDVCSEL_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "AVDD_11")
 				(pintype "power_in")
 			)
 		)
@@ -4432,17 +4870,6 @@
 		)
 		(net
 			(code "31")
-			(name "unconnected-(J23-Pin_5-Pad5)")
-			(class "Default")
-			(node
-				(ref "J23")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "32")
 			(name "unconnected-(U1-PA4{slash}~{SPI1_SS}-Pad16)")
 			(class "Default")
 			(node
@@ -4453,7 +4880,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "32")
 			(name "unconnected-(U1-PA5{slash}SPI1_CLK-Pad15)")
 			(class "Default")
 			(node
@@ -4464,7 +4891,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "33")
 			(name "unconnected-(U1-PA6{slash}SPI1_MISO-Pad14)")
 			(class "Default")
 			(node
@@ -4475,7 +4902,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "34")
 			(name "unconnected-(U1-PA7{slash}SPI1_MOSI-Pad13)")
 			(class "Default")
 			(node
@@ -4486,7 +4913,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "35")
 			(name "unconnected-(U1-PA8-Pad19)")
 			(class "Default")
 			(node
@@ -4497,7 +4924,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "36")
 			(name "unconnected-(U1-PA9-Pad20)")
 			(class "Default")
 			(node
@@ -4508,7 +4935,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "37")
 			(name "unconnected-(U1-PA10{slash}PIN_A3-Pad25)")
 			(class "Default")
 			(node
@@ -4519,7 +4946,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "38")
 			(name "unconnected-(U1-PA15{slash}PIN_A4-Pad3)")
 			(class "Default")
 			(node
@@ -4530,7 +4957,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "39")
 			(name "unconnected-(U1-PB2{slash}PIN_A2-Pad26)")
 			(class "Default")
 			(node
@@ -4541,7 +4968,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "40")
 			(name "unconnected-(U1-PB3{slash}PIN_A0-Pad32)")
 			(class "Default")
 			(node
@@ -4552,7 +4979,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "41")
 			(name "unconnected-(U1-PB4{slash}PIN_A1-Pad31)")
 			(class "Default")
 			(node
@@ -4563,7 +4990,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "42")
 			(name "unconnected-(U1-PB6{slash}UART1_TX-Pad4)")
 			(class "Default")
 			(node
@@ -4574,7 +5001,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "43")
 			(name "unconnected-(U1-PB7{slash}UART1_RX-Pad5)")
 			(class "Default")
 			(node
@@ -4585,7 +5012,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "44")
 			(name "unconnected-(U1-PB12-Pad27)")
 			(class "Default")
 			(node
@@ -4593,6 +5020,17 @@
 				(pin "27")
 				(pinfunction "PB12_27")
 				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U3-DNC-Pad8)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "DNC_8")
+				(pintype "no_connect")
 			)
 		)
 	)

@@ -22,7 +22,7 @@ Transmettre l’état initial, les transitions confirmées et un message périod
 
 ## Matériel retenu
 
-Le schéma final comprend le RAK3172, le BQ25570 configuré pour une supercapacité limitée à 4 V, le raccordement du module Pololu 3692/VL53L4CD par J23 et l’empreinte de l’antenne IFA 868 MHz. Le PCB, le firmware, le boîtier et le tableau de bord restent à réaliser.
+Le schéma final comprend le RAK3172, le BQ25570 configuré pour une supercapacité limitée à 4 V, le VL53L4CD intégré en I²C et l’empreinte de l’antenne IFA 868 MHz. Le PCB, le firmware, le boîtier et le tableau de bord restent à réaliser.
 
 Utiliser des identifiants fictifs et aucune donnée de patient pendant la démonstration.
 

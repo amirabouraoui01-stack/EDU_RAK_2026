@@ -15,9 +15,9 @@ Confirmer la référence de la supercapacité et sa tension maximale avant branc
 | J20 RF | Accès coaxial au réseau RF ; vérifier son usage avec l’antenne IFA imprimée |
 | J21 UART2 | PWR, GND, TX module, RX module |
 | J22 SWD | PWR, GND, SWDIO, SWCLK, NRST |
-| J23 capteur | VIN, GND, SDA, SCL, NC, GPIO1, XSHUT |
+| U3 capteur | Rail PWR, SDA, SCL, GPIO1 et XSHUT |
 
-Utiliser un adaptateur UART logique 3,3 V, croiser TX/RX et partager la masse. Ne pas alimenter PWR par deux sources en parallèle. Pour J23, suivre les noms des broches du module Pololu 3692, pas leur position physique : sa broche VDD reste non connectée.
+Utiliser un adaptateur UART logique 3,3 V, croiser TX/RX et partager la masse. Ne pas alimenter PWR par deux sources en parallèle. Vérifier la détection du VL53L4CD à l’adresse I²C 7 bits 0x29.
 
 ## Qualification de la porte
 

@@ -24,7 +24,7 @@ VOUT          = VBIAS × (1 + ROUT2/ROUT1)
 | Fin de charge | ROV1 = 6,19 MΩ ; ROV2 = 6,81 MΩ | 3,8118 V |
 | Seuil bas / reprise | ROK1 = 4,22 MΩ ; ROK2 = 7,87 MΩ ; ROK3 = 511 kΩ | 3,4666 V / 3,6131 V |
 | Hystérésis VBAT_OK | Même pont ROK | 146,5 mV |
-| Rail RAK et module Pololu | ROUT1 = 4,99 MΩ ; ROUT2 = 7,87 MΩ | 3,1184 V |
+| Rail RAK et capteur VL53L4CD | ROUT1 = 4,99 MΩ ; ROUT2 = 7,87 MΩ | 3,1184 V |
 
 Les sommes valent respectivement 13 MΩ, 12,601 MΩ et 12,86 MΩ. **Employer des résistances de précision 0,1 % pour ces sept résistances**, pas les tolérances génériques de l’ancienne carte. ROK1 et ROK2 gardent leur valeur mais leur précision est maintenant spécifiée.
 
@@ -38,7 +38,7 @@ L’hystérésis de régulation de charge VBAT_OV est interne au BQ ; ROK3 règl
 
 ## Pourquoi réduire la sortie à environ 3,12 V
 
-Le rail précédent d’environ 3,36 V laissait peu de marge entre la tension de stockage et la sortie buck près de la coupure. Le RAK3172 et le module Pololu 3692 sont compatibles avec le nouveau rail. La marge obtenue doit encore être vérifiée en émission, avec les tolérances, le courant et l’ESR réels. Ce rail n’est pas automatiquement compatible avec toutes les cartes marquées 3,3 V.
+Le rail précédent d’environ 3,36 V laissait peu de marge entre la tension de stockage et la sortie buck près de la coupure. Le RAK3172 et le VL53L4CD intégré sont compatibles avec le nouveau rail. La marge obtenue doit encore être vérifiée en émission, avec les tolérances, le courant et l’ESR réels. Ce rail n’est pas automatiquement compatible avec toutes les cartes marquées 3,3 V.
 
 Le buck est donné jusqu’à environ 110 mA typiques selon les conditions TI. Le courant capteur et le courant radio s’additionnent ; décaler leurs phases actives et mesurer les pointes avant d’annoncer une alimentation validée. La tension d’entrée solaire doit également respecter les contraintes de VIN et de VBAT_OV de TI. J19 reste sur VSTOR ; la protection interne liée à VBAT ne doit pas être supposée effective pour tout branchement externe.
 

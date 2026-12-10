@@ -10,10 +10,10 @@
     20
   ],
   "fraction_aire_antenne": 0.3,
-  "empreintes": 45,
-  "segments": 446,
-  "vias": 50,
-  "vias_GND": 10,
+  "empreintes": 51,
+  "segments": 567,
+  "vias": 56,
+  "vias_GND": 11,
   "percage_min_mm": 0.3,
   "plan_GND": "In2.Cu",
   "signaux_sur_In2": 0,
@@ -61,7 +61,7 @@
   },
   "largeur_min_mm": 0.15,
   "pistes_sur_nets_NC": [],
-  "sha256_PCB": "125dbc51d74691f368ea69355d0812e8258093539a68cda97bb79b671403cace",
+  "sha256_PCB": "bb8cff94c0535b96d8b1845f2a9be74c4a8d4d9c850bb9de2c43b315f1d61d81",
   "cuivre_antenne_mm": [
     32.5,
     18.5
@@ -87,7 +87,7 @@
     },
     "reserve": "Modèle CST simplifié ; la directivité ne mesure pas le gain réalisé ni la portée de la carte assemblée."
   },
-  "empreintes_circuit": 42,
+  "empreintes_circuit": 48,
   "trous_fixation": 3,
   "composants_verso": 0,
   "RF_adaptation": {
@@ -96,5 +96,11 @@
     "largeur_principale_mm": 0.35,
     "cible_ohms": 50,
     "dielectrique_F_Cu_In1_mm": 0.2
+  },
+  "capteur_U3": {
+    "reference": "VL53L4CDV0DH/1",
+    "bus": "I2C",
+    "adresse_7_bits": "0x29",
+    "alimentation": "PWR 3.118 V nominal"
   }
 }

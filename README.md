@@ -38,16 +38,16 @@ Ouvrir **[le projet KiCad VeillePorte](VeillePorte/veilleporte_complet.kicad_pro
 | Fonction | Composant / raccordement |
 |---|---|
 | Microcontrôleur et LoRaWAN | RAK3172(H), bande 868 MHz |
-| Détection de porte | VL53L4CD (STMicroelectronics), module Pololu réf. 3692, relié par J23. [Fiche Pololu](https://www.pololu.com/product/3692) |
+| Détection de porte | VL53L4CDV0DH/1 (STMicroelectronics), soudé sur le PCB et raccordé en I²C. [Fiche ST](https://www.st.com/resource/en/datasheet/vl53l4cd.pdf) |
 | Récupération d’énergie | BQ25570, réglé pour un stockage limité à 4 V |
 | Antenne | IFA imprimée 868 MHz, empreinte KiCad liée à RF et masse |
 | Interface | UART2, SWD, reset et BOOT0 |
 
-J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du module. Voir le [câblage du capteur](docs/CAPTEUR_IR.md). Les composants NC et C22 de la feuille BQ sont conservés. Le schéma BQ original reste dans l’archive EDU RAK sous references/.
+Le capteur U3 utilise le bus I²C du RAK3172. Voir le [raccordement du capteur](docs/CAPTEUR_IR.md). Les composants NC et C22 de la feuille BQ sont conservés. Le schéma BQ original reste dans l’archive EDU RAK sous references/.
 
 ## État actuel
 
-- Schéma : 42 composants ; 0 erreur ERC et 3 avertissements documentés.
+- Schéma : 48 composants ; 0 erreur ERC et 3 avertissements documentés.
 - PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; assemblage au recto, plan GND sur In2.Cu et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
@@ -60,7 +60,7 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 - [Architecture et limites](docs/ARCHITECTURE.md)
 - [Spécification fonctionnelle](docs/VEILLEPORTE.md)
 - [Alimentation BQ25570](docs/ALIMENTATION.md)
-- [Capteur IR et câble J23](docs/CAPTEUR_IR.md)
+- [Capteur IR intégré](docs/CAPTEUR_IR.md)
 - [Antenne CST et intégration](docs/ANTENNE_CST.md)
 - [Empreinte KiCad de l’antenne](docs/EMPREINTE_ANTENNE.md)
 - [État et validations](docs/ETAT_DU_PROJET.md)
