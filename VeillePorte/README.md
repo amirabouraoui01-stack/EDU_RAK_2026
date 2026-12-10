@@ -20,15 +20,19 @@ Les données brutes et figures sont dans [exports/radio](exports/radio/). L’ac
 | Couche | Utilisation |
 |---|---|
 | F.Cu | Tous les composants, alimentations, trajet RF et raccords aux vias |
-| In1.Cu | Signaux, dont ceux du RAK3172 |
+| In1.Cu | Signaux du RAK3172 et référence GND sous la ligne RF |
 | In2.Cu | Plan GND, sans piste de signal |
 | B.Cu | Liaisons et raccords |
 
-Le routage comporte 454 segments et 52 vias, dont 11 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
+Le routage comporte 446 segments et 50 vias, dont 10 GND. Tous les perçages de vias sont d’au moins 0,30 mm. Les remplissages GND externes rejoignent le plan In2.Cu par les vias de masse.
 
-Les 47 empreintes du schéma sont placées au recto. Les trois trous de fixation sont des empreintes mécaniques. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les connecteurs sont disposés sur les côtés. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
+Les 42 empreintes du schéma sont placées au recto. Les trois trous de fixation sont des empreintes mécaniques. Le module VL53L4CD Pololu 3692 reste externe, raccordé à J23. Les références des composants figurent sur la sérigraphie du recto. J10 fournit les deux pastilles traversantes pour souder les fils solaires.
 
-R12, C6 et L1 conservent leurs empreintes RF 0603 ; R12 vaut 0 Ω, C6/L1 sont non montés. **C22 reste non monté**. La branche de court-circuit IFA touche sa pastille GND, avec net tie 1/2 intentionnel.
+### Liaison RF et adaptation
+
+La sortie RF du RAK3172 (broche 12) passe par R13 (0 Ω, 0402). Le connecteur J24 Hirose U.FL-R-SMT-1 et le condensateur C6 se raccordent au nœud RF_SRC. R12 (0 Ω, 0603) relie ce nœud à l’antenne IFA AE1. C6 et L1 sont des emplacements d’adaptation en dérivation vers GND, laissés non montés pour la mise au point. Retirer R12 pour tester le module ou une antenne externe via J24 en isolant l’IFA. C22 reste non monté.
+
+La ligne principale sur F.Cu utilise 0,35 mm de largeur et un écart nominal de 0,20 mm au cuivre latéral, avec un plan GND local sur In1.Cu à 0,20 mm sous F.Cu. Le calcul coplanaire donne environ 51 Ω pour un FR4 nominal à εr = 4,3 hors cuivre épais et masque. Les transitions vers les pastilles et l’IFA sont plus étroites. Spécifier 50 Ω au fabricant et vérifier l’adaptation au VNA sur le prototype.
 
 ### Fixations
 

@@ -10,10 +10,10 @@
     20
   ],
   "fraction_aire_antenne": 0.3,
-  "empreintes": 50,
-  "segments": 454,
-  "vias": 52,
-  "vias_GND": 11,
+  "empreintes": 45,
+  "segments": 446,
+  "vias": 50,
+  "vias_GND": 10,
   "percage_min_mm": 0.3,
   "plan_GND": "In2.Cu",
   "signaux_sur_In2": 0,
@@ -61,7 +61,7 @@
   },
   "largeur_min_mm": 0.15,
   "pistes_sur_nets_NC": [],
-  "sha256_PCB": "fa80e1ec44446687cf687398f90fb80e7be9b4a6441f1d3d93fc7add250ec603",
+  "sha256_PCB": "125dbc51d74691f368ea69355d0812e8258093539a68cda97bb79b671403cace",
   "cuivre_antenne_mm": [
     32.5,
     18.5
@@ -87,7 +87,14 @@
     },
     "reserve": "Modèle CST simplifié ; la directivité ne mesure pas le gain réalisé ni la portée de la carte assemblée."
   },
-  "empreintes_circuit": 47,
+  "empreintes_circuit": 42,
   "trous_fixation": 3,
-  "composants_verso": 0
+  "composants_verso": 0,
+  "RF_adaptation": {
+    "R13": "0R 0402",
+    "connecteur": "J24 Hirose U.FL-R-SMT-1",
+    "largeur_principale_mm": 0.35,
+    "cible_ohms": 50,
+    "dielectrique_F_Cu_In1_mm": 0.2
+  }
 }

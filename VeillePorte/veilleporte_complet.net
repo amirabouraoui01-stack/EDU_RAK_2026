@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\amira\\Desktop\\projet_kicad\\EDU_RAK_2026\\VeillePorte\\veilleporte_complet.kicad_sch")
-		(date "2026-11-30T12:11:41")
+		(date "2026-12-10T19:31:58")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -1351,6 +1351,60 @@
 			)
 		)
 		(comp
+			(ref "J24")
+			(value "U.FL-R-SMT-1")
+			(footprint "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_Coaxial")
+				(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2d42d744-24af-4f67-bda1-9e8e6fafd96c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "L1")
 			(value "DNP")
 			(footprint "Inductor_SMD:L_0603_1608Metric")
@@ -1798,6 +1852,60 @@
 			)
 		)
 		(comp
+			(ref "R13")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "VeillePorte")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "veilleporte")
+			)
+			(property
+				(name "Sheetfile")
+				(value "veilleporte_complet.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fcf29aa3-3008-4e23-92b3-a7a870aef9ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "ROK1")
 			(value "4.22M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -1849,63 +1957,6 @@
 				(tstamps "/")
 			)
 			(tstamps "807426fd-ac62-4d3f-abf4-03fe4373e498")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "ROK1B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "fe8ecef4-f057-4d84-986b-ccf6cac6e3eb")
 			(units
 				(unit
 					(name "A")
@@ -1987,63 +2038,6 @@
 			)
 		)
 		(comp
-			(ref "ROK2B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7c04fa6a-4ecf-4f71-a862-3d2bcb575a59")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "ROK3")
 			(value "511k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -2095,63 +2089,6 @@
 				(tstamps "/")
 			)
 			(tstamps "87e4fd2f-57da-4fe2-a94a-bdb9b66a081f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "ROK3B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "aaea3b71-355c-4a67-a8b7-fc5d87c64300")
 			(units
 				(unit
 					(name "A")
@@ -2233,63 +2170,6 @@
 			)
 		)
 		(comp
-			(ref "ROUT1B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7843e5ae-249e-4a44-8c99-c8d6e1e87258")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "ROUT2")
 			(value "7.87M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -2341,63 +2221,6 @@
 				(tstamps "/")
 			)
 			(tstamps "e2fe3136-2e17-48ab-a8a1-60e65e7aefde")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "ROUT2B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "fc38fd61-e7df-403b-b535-86ef88820a80")
 			(units
 				(unit
 					(name "A")
@@ -2479,63 +2302,6 @@
 			)
 		)
 		(comp
-			(ref "ROV1B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "11ea9a4f-56bc-4fc4-999d-04687c3f52d9")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "ROV2")
 			(value "6.81M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -2587,63 +2353,6 @@
 				(tstamps "/")
 			)
 			(tstamps "a31e7a82-1f42-4c01-b46b-a72d5de6e301")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "ROV2B1")
-			(value "R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "veilleporte")
-			)
-			(property
-				(name "Sheetfile")
-				(value "veilleporte_complet.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "3a6c35dd-dd30-4189-b45f-0a1d2625a410")
 			(units
 				(unit
 					(name "A")
@@ -3164,6 +2873,48 @@
 				(pin
 					(num "2")
 					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_Coaxial")
+			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			(footprints
+				(fp "*BNC*")
+				(fp "*SMA*")
+				(fp "*SMB*")
+				(fp "*SMC*")
+				(fp "*Cinch*")
+				(fp "*LEMO*")
+				(fp "*UMRF*")
+				(fp "*MCX*")
+				(fp "*U.FL*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_Coaxial")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "In")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Ext")
 					(type "passive")
 				)
 			)
@@ -3884,15 +3635,10 @@
 		)
 		(net
 			(code "4")
-			(name "/RF_SRC")
+			(name "/RF_RAK")
 			(class "Default")
 			(node
-				(ref "C6")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R12")
+				(ref "R13")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -3905,6 +3651,32 @@
 		)
 		(net
 			(code "5")
+			(name "/RF_SRC")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J24")
+				(pin "1")
+				(pinfunction "In_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
 			(name "/SWCLK")
 			(class "Default")
 			(node
@@ -3921,7 +3693,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "7")
 			(name "/SWDIO")
 			(class "Default")
 			(node
@@ -3938,7 +3710,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "8")
 			(name "/UART2_RX")
 			(class "Default")
 			(node
@@ -3955,7 +3727,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "9")
 			(name "/UART2_TX")
 			(class "Default")
 			(node
@@ -3972,16 +3744,11 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "10")
 			(name "/VRDIV")
 			(class "Default")
 			(node
 				(ref "ROK3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROK3B1")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -3991,17 +3758,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROUT2B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROV2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROV2B1")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -4013,7 +3770,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "11")
 			(name "GND")
 			(class "Default")
 			(node
@@ -4123,6 +3880,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J24")
+				(pin "2")
+				(pinfunction "Ext_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "L1")
 				(pin "2")
 				(pinfunction "2_2")
@@ -4144,27 +3907,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROK1B1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROUT1")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "ROUT1B1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROV1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROV1B1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4241,7 +3989,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "12")
 			(name "I2C_SCL")
 			(class "Default")
 			(node
@@ -4258,7 +4006,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "I2C_SDA")
 			(class "Default")
 			(node
@@ -4275,7 +4023,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "IR_INT")
 			(class "Default")
 			(node
@@ -4292,7 +4040,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "IR_XSHUT")
 			(class "Default")
 			(node
@@ -4309,7 +4057,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "Net-(J3-Pin_1)")
 			(class "Default")
 			(node
@@ -4337,7 +4085,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "Net-(J4-Pin_2)")
 			(class "Default")
 			(node
@@ -4370,7 +4118,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "Net-(J10-Pin_1)")
 			(class "Default")
 			(node
@@ -4387,7 +4135,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "Net-(J19-Pin_2)")
 			(class "Default")
 			(node
@@ -4420,7 +4168,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "Net-(U2-LBOOST)")
 			(class "Default")
 			(node
@@ -4437,7 +4185,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "Net-(U2-LBUCK)")
 			(class "Default")
 			(node
@@ -4454,7 +4202,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "Net-(U2-OK_HYST)")
 			(class "Default")
 			(node
@@ -4463,17 +4211,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROK2B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROK3")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROK3B1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4485,7 +4223,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "Net-(U2-OK_PROG)")
 			(class "Default")
 			(node
@@ -4494,17 +4232,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROK1B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROK2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROK2B1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4516,7 +4244,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "Net-(U2-VBAT)")
 			(class "Default")
 			(node
@@ -4537,7 +4265,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "Net-(U2-VBAT_OV)")
 			(class "Default")
 			(node
@@ -4546,17 +4274,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROV1B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROV2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROV2B1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4568,7 +4286,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "Net-(U2-VOUT_SET)")
 			(class "Default")
 			(node
@@ -4577,17 +4295,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "ROUT1B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "ROUT2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "ROUT2B1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4599,7 +4307,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "Net-(U2-VREF_SAMP)")
 			(class "Default")
 			(node
@@ -4615,7 +4323,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "PWR")
 			(class "Default")
 			(node
@@ -4680,7 +4388,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "VBAT_OK")
 			(class "Default")
 			(node
@@ -4702,7 +4410,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "VBAT_OK_3V3")
 			(class "Default")
 			(node
@@ -4723,7 +4431,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "unconnected-(J23-Pin_5-Pad5)")
 			(class "Default")
 			(node
@@ -4734,7 +4442,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "unconnected-(U1-PA4{slash}~{SPI1_SS}-Pad16)")
 			(class "Default")
 			(node
@@ -4745,7 +4453,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "unconnected-(U1-PA5{slash}SPI1_CLK-Pad15)")
 			(class "Default")
 			(node
@@ -4756,7 +4464,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "unconnected-(U1-PA6{slash}SPI1_MISO-Pad14)")
 			(class "Default")
 			(node
@@ -4767,7 +4475,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "unconnected-(U1-PA7{slash}SPI1_MOSI-Pad13)")
 			(class "Default")
 			(node
@@ -4778,7 +4486,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "unconnected-(U1-PA8-Pad19)")
 			(class "Default")
 			(node
@@ -4789,7 +4497,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "unconnected-(U1-PA9-Pad20)")
 			(class "Default")
 			(node
@@ -4800,7 +4508,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "unconnected-(U1-PA10{slash}PIN_A3-Pad25)")
 			(class "Default")
 			(node
@@ -4811,7 +4519,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "unconnected-(U1-PA15{slash}PIN_A4-Pad3)")
 			(class "Default")
 			(node
@@ -4822,7 +4530,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "unconnected-(U1-PB2{slash}PIN_A2-Pad26)")
 			(class "Default")
 			(node
@@ -4833,7 +4541,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "unconnected-(U1-PB3{slash}PIN_A0-Pad32)")
 			(class "Default")
 			(node
@@ -4844,7 +4552,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "unconnected-(U1-PB4{slash}PIN_A1-Pad31)")
 			(class "Default")
 			(node
@@ -4855,7 +4563,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "unconnected-(U1-PB6{slash}UART1_TX-Pad4)")
 			(class "Default")
 			(node
@@ -4866,7 +4574,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "unconnected-(U1-PB7{slash}UART1_RX-Pad5)")
 			(class "Default")
 			(node
@@ -4877,7 +4585,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "unconnected-(U1-PB12-Pad27)")
 			(class "Default")
 			(node

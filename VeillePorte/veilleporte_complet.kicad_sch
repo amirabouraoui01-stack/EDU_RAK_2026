@@ -12,6 +12,7 @@
 		(comment 1 "Module Pololu 3692 externe ; supercapacite 4 V ; PCB 4 couches route - RF a revalider")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_Coaxial" (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0.254 3.048 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_Coaxial" (at 2.921 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Conn_Coaxial_0_1" (polyline (pts (xy -2.54 0) (xy -0.508 0)) (stroke (width 0) (type default)) (fill (type none))) (arc (start 1.778 0) (mid 0.222 -1.8079) (end -1.778 -0.508) (stroke (width 0.254) (type default)) (fill (type none))) (arc (start -1.778 0.508) (mid 0.2221 1.8084) (end 1.778 0) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 0 0) (radius 0.508) (stroke (width 0.2032) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -1.778)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "Conn_Coaxial_1_1" (pin passive line (at -5.08 0 0) (length 2.54) (name "In" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -5.08 90) (length 2.54) (name "Ext" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 		(symbol "Battery_Management:BQ25570"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5099,16 +5100,7 @@
 		)
 		(uuid "194f06fb-cbdd-4d74-b5e6-d07881a0e4d2")
 	)
-	(wire
-		(pts
-			(xy 213.36 123.19) (xy 224.79 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19ed4cc9-b6e8-4cfc-98b2-102dae6f1464")
-	)
+
 	(wire
 		(pts
 			(xy 74.93 76.2) (xy 144.78 76.2)
@@ -5249,16 +5241,7 @@
 		)
 		(uuid "2cabc590-8f82-4492-9a1a-4dd790f6e8fd")
 	)
-	(wire
-		(pts
-			(xy 190.5 106.68) (xy 201.93 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2de04cbd-9100-4d91-8034-cb05f8f79d2a")
-	)
+
 	(wire
 		(pts
 			(xy 175.26 85.09) (xy 180.34 85.09)
@@ -5349,16 +5332,7 @@
 		)
 		(uuid "3bdd54f1-6cc0-4a69-9eca-d0e81e098a55")
 	)
-	(wire
-		(pts
-			(xy 190.5 110.49) (xy 201.93 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d16eea8-f2f3-4e2f-8f04-17386477825e")
-	)
+
 	(wire
 		(pts
 			(xy 325.12 39.37) (xy 325.12 44.45)
@@ -5399,16 +5373,7 @@
 		)
 		(uuid "3f62d658-a82b-4705-9816-b1b6f043a267")
 	)
-	(wire
-		(pts
-			(xy 213.36 110.49) (xy 223.52 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4144861a-c9a7-49d8-912c-612f2af4ef97")
-	)
+
 	(wire
 		(pts
 			(xy 175.26 100.33) (xy 180.34 100.33)
@@ -5429,16 +5394,7 @@
 		)
 		(uuid "44adff91-99ef-4c3f-bae7-91d8e53b83ec")
 	)
-	(wire
-		(pts
-			(xy 213.36 99.06) (xy 223.52 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4532d048-7457-4ca4-b22b-20ff778265ee")
-	)
+
 	(wire
 		(pts
 			(xy 218.44 97.79) (xy 213.36 97.79)
@@ -5499,16 +5455,7 @@
 		)
 		(uuid "4b882881-bd45-4208-8b7a-f9cf34cf323c")
 	)
-	(wire
-		(pts
-			(xy 213.36 106.68) (xy 223.52 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b95e350-868b-4c11-8d97-e1cc4ce2843d")
-	)
+
 	(wire
 		(pts
 			(xy 124.46 107.95) (xy 124.46 110.49)
@@ -5649,16 +5596,7 @@
 		)
 		(uuid "6305a56d-1bd7-4147-ac30-5159df241e2f")
 	)
-	(wire
-		(pts
-			(xy 213.36 118.11) (xy 223.52 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "642ff119-6db0-4d2a-be84-6da88bda0103")
-	)
+
 	(wire
 		(pts
 			(xy 411.48 157.48) (xy 386.08 157.48)
@@ -5739,16 +5677,7 @@
 		)
 		(uuid "6ee7d105-3020-46c9-9e64-c7e8bb8cab5b")
 	)
-	(wire
-		(pts
-			(xy 238.76 118.11) (xy 248.92 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "723e6507-e54f-4ac9-a0ba-830d22f4e3ca")
-	)
+
 	(wire
 		(pts
 			(xy 182.88 35.56) (xy 182.88 38.1)
@@ -5899,26 +5828,8 @@
 		)
 		(uuid "80b45fa1-ba81-486f-b0af-469542665517")
 	)
-	(wire
-		(pts
-			(xy 213.36 130.81) (xy 224.79 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80f90818-0507-4ce3-a622-837f06df4504")
-	)
-	(wire
-		(pts
-			(xy 238.76 99.06) (xy 248.92 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81bb3876-8583-4ee4-b55e-f548dae2907b")
-	)
+
+
 	(wire
 		(pts
 			(xy 243.84 97.79) (xy 238.76 97.79)
@@ -6179,16 +6090,7 @@
 		)
 		(uuid "a6d2555a-0d4c-4c9f-978a-13f402c27f8a")
 	)
-	(wire
-		(pts
-			(xy 190.5 118.11) (xy 201.93 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7144e7e-c57d-4923-915d-147d223b8b15")
-	)
+
 	(wire
 		(pts
 			(xy 228.6 59.69) (xy 228.6 63.5)
@@ -6309,16 +6211,8 @@
 		)
 		(uuid "c7986da5-7249-4249-bbd4-152ec5533382")
 	)
-	(wire
-		(pts
-			(xy 406.4 52.07) (xy 467.36 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7ff4184-0739-4437-a5e8-6551b481fe8b")
-	)
+(wire (pts (xy 406.4 52.07) (xy 420.37 52.07)) (stroke (width 0) (type default)) (uuid "a42d7ed4-8cd1-4de0-8a5a-b6eff16ca738"))
+(wire (pts (xy 427.99 52.07) (xy 467.36 52.07)) (stroke (width 0) (type default)) (uuid "32db526d-7268-4b5a-8cd5-4f905e6c83bf"))
 	(wire
 		(pts
 			(xy 35.56 71.12) (xy 35.56 67.31)
@@ -6419,16 +6313,7 @@
 		)
 		(uuid "cca891f4-84a5-428d-8fda-985d4c0a5272")
 	)
-	(wire
-		(pts
-			(xy 238.76 106.68) (xy 248.92 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd320735-8370-4366-8d65-aea9c896032e")
-	)
+
 	(wire
 		(pts
 			(xy 185.42 95.25) (xy 185.42 107.95)
@@ -6449,16 +6334,7 @@
 		)
 		(uuid "cf916ca1-19c1-4cae-9c2c-3cb33815d277")
 	)
-	(wire
-		(pts
-			(xy 190.5 99.06) (xy 201.93 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d16b9f2e-45b0-4ecc-819e-437cee65ad37")
-	)
+
 	(wire
 		(pts
 			(xy 52.07 73.66) (xy 52.07 76.2)
@@ -6619,16 +6495,7 @@
 		)
 		(uuid "e299c5d5-4af3-4dd2-b5d2-fb053c6729ad")
 	)
-	(wire
-		(pts
-			(xy 238.76 110.49) (xy 248.92 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3595d64-1d01-408f-9b93-bdac986bbb59")
-	)
+
 	(wire
 		(pts
 			(xy 386.08 148.59) (xy 386.08 157.48)
@@ -8761,88 +8628,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 248.92 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "11ea9a4f-56bc-4fc4-999d-04687c3f52d9")
-		(property "Reference" "ROV1B1"
-			(at 251.46 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 251.46 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 247.142 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 248.92 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45010436-0711-4432-84e0-2a6f0f0db9de")
-		)
-		(pin "2"
-			(uuid "16a8e957-c4ed-47de-bdd2-fa37cf71a565")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROV1B1")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:R")
 		(at 213.36 114.3 0)
@@ -9263,88 +9049,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 248.92 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "3a6c35dd-dd30-4189-b45f-0a1d2625a410")
-		(property "Reference" "ROV2B1"
-			(at 251.46 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 251.46 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 247.142 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 248.92 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "68f3369e-de15-45d8-b6dc-b7b9c31ab3bc")
-		)
-		(pin "1"
-			(uuid "64346b24-e877-42a4-8849-e1ce24509180")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROV2B1")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:C")
 		(at 182.88 41.91 180)
@@ -10122,170 +9827,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 201.93 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "7843e5ae-249e-4a44-8c99-c8d6e1e87258")
-		(property "Reference" "ROUT1B1"
-			(at 204.47 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 204.47 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 200.152 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 201.93 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "79741fb9-0c55-4c44-ba9b-7fb90b12d346")
-		)
-		(pin "1"
-			(uuid "d2f5ae23-e2fe-4ab5-bc67-018a89696d5e")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROUT1B1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 223.52 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "7c04fa6a-4ecf-4f71-a862-3d2bcb575a59")
-		(property "Reference" "ROK2B1"
-			(at 226.06 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 226.06 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 221.742 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 223.52 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2695b7ce-f019-47d8-86f0-8c24fdc07eea")
-		)
-		(pin "1"
-			(uuid "c07d47ec-9981-483d-acd4-39600913d06b")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROK2B1")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
 	(symbol
 		(lib_id "VeillePorte:B3U-1000P")
 		(at 435.61 144.78 0)
@@ -12071,88 +11614,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 223.52 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "aaea3b71-355c-4a67-a8b7-fc5d87c64300")
-		(property "Reference" "ROK3B1"
-			(at 226.06 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 226.06 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 221.742 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 223.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d77e5800-aa92-493e-b633-211311b6c1ca")
-		)
-		(pin "2"
-			(uuid "8f80e3bd-60fe-4126-84b9-cd2c7d9501a1")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROK3B1")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:L")
 		(at 129.54 73.66 90)
@@ -13718,170 +13180,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 201.93 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "fc38fd61-e7df-403b-b535-86ef88820a80")
-		(property "Reference" "ROUT2B1"
-			(at 204.47 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 204.47 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 200.152 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 201.93 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f50bfd35-7250-4881-9aa9-2ce056222fed")
-		)
-		(pin "1"
-			(uuid "11f549d7-36b0-43db-81d7-4bdd67e0b5b4")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROUT2B1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 224.79 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "fe8ecef4-f057-4d84-986b-ccf6cac6e3eb")
-		(property "Reference" "ROK1B1"
-			(at 227.33 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 227.33 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 223.012 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 224.79 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ab7d719e-cfdb-4b9a-8544-a8c00b2ff296")
-		)
-		(pin "1"
-			(uuid "db9c27fe-5a2c-48d7-954b-4970e74dca61")
-		)
-		(instances
-			(project "veilleporte_complet"
-				(path "/7b09fa79-7372-4685-ba42-4de3750bbcc2"
-					(reference "ROK1B1")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
 (symbol
 		(lib_id "power:GND")
 		(at 527.0500 30.4800 180)
@@ -13972,4 +13272,15 @@
 		)
 	)
 	(embedded_fonts no)
+
+(symbol (lib_id "Connector:Conn_Coaxial") (at 459.74 24.13 0) (unit 1)
+ (in_bom yes) (on_board yes) (dnp no) (uuid "2d42d744-24af-4f67-bda1-9e8e6fafd96c")
+ (property "Reference" "J24" (at 464.82 21.59 0) (effects (font (size 1 1))))
+ (property "Value" "U.FL-R-SMT-1" (at 469.9 24.13 0) (effects (font (size 1 1))))
+ (property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical" (at 459.74 24.13 0) (effects (font (size 1 1)) (hide yes)))
+ (pin "1" (uuid "00e840ff-93fd-40e7-a599-5505762d1634")) (pin "2" (uuid "2aaa8844-2c64-4b59-8be2-5625f33d7101"))
+ (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "J24") (unit 1)))))
+(wire (pts (xy 448.31 24.13) (xy 454.66 24.13)) (stroke (width 0) (type default)) (uuid "dd9c5389-a83a-4d06-a03e-630c04919ccb"))(label "RF_SRC" (at 448.31 24.13 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0cbe755c-15ec-4985-81dc-7b36572e7ecf"))(symbol (lib_id "power:GND") (at 459.74 29.21 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a73bff99-ca30-420b-a7d9-b223d630052e") (property "Reference" "#PWR0999" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 459.74 31.75 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 459.74 31.75 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "302e3bc7-c6ac-4efb-b5b3-307fd1d0b317")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "#PWR0999") (unit 1)))))
+(symbol (lib_id "VeillePorte:R") (at 424.18 52.07 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "fcf29aa3-3008-4e23-92b3-a7a870aef9ab") (property "Reference" "R13" (at 424.18 48.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Value" "0R" (at 424.18 55.88 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 424.18 52.07 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Datasheet" "" (at 424.18 52.07 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.1 1.1)) (justify left))) (property "Description" "" (at 424.18 52.07 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b42a7904-41ac-4ecf-b406-a67e3bf446bb")) (pin "2" (uuid "896958ac-88ef-478e-b335-c2f966e2d433")) (instances (project "veilleporte_complet" (path "/7b09fa79-7372-4685-ba42-4de3750bbcc2" (reference "R13") (unit 1)))))
+(label "RF_RAK" (at 406.4 52.07 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a6e8eeed-96f9-43b2-b680-27db772f2954"))
 )

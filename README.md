@@ -38,7 +38,7 @@ Ouvrir **[le projet KiCad VeillePorte](VeillePorte/veilleporte_complet.kicad_pro
 | Fonction | Composant / raccordement |
 |---|---|
 | Microcontrôleur et LoRaWAN | RAK3172(H), bande 868 MHz |
-| Détection de porte | Module VL53L4CD Pololu 3692, relié par J23 |
+| Détection de porte | VL53L4CD (STMicroelectronics), module Pololu réf. 3692, relié par J23. [Fiche Pololu](https://www.pololu.com/product/3692) |
 | Récupération d’énergie | BQ25570, réglé pour un stockage limité à 4 V |
 | Antenne | IFA imprimée 868 MHz, empreinte KiCad liée à RF et masse |
 | Interface | UART2, SWD, reset et BOOT0 |
@@ -47,7 +47,7 @@ J23 est le brochage du câble du projet, pas l’ordre physique des pastilles du
 
 ## État actuel
 
-- Schéma : 47 composants ; 0 erreur ERC et 3 avertissements documentés.
+- Schéma : 42 composants ; 0 erreur ERC et 3 avertissements documentés.
 - PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; assemblage au recto, plan GND sur In2.Cu et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
