@@ -11,11 +11,11 @@
   ],
   "fraction_aire_antenne": 0.3,
   "empreintes": 51,
-  "segments": 567,
-  "vias": 56,
-  "vias_GND": 11,
+  "segments": 499,
+  "vias": 61,
+  "vias_GND": 16,
   "percage_min_mm": 0.3,
-  "plan_GND": "In2.Cu",
+  "plan_GND": "In1.Cu et In2.Cu",
   "signaux_sur_In2": 0,
   "C22_DNP": true,
   "RF_0603": {
@@ -61,7 +61,7 @@
   },
   "largeur_min_mm": 0.15,
   "pistes_sur_nets_NC": [],
-  "sha256_PCB": "bb8cff94c0535b96d8b1845f2a9be74c4a8d4d9c850bb9de2c43b315f1d61d81",
+  "sha256_PCB": "f11c7c57863c4095564b7a39ae67a15c79fd99dbf981c4775083ddeabdc0ffd2",
   "cuivre_antenne_mm": [
     32.5,
     18.5
@@ -91,7 +91,7 @@
   "trous_fixation": 3,
   "composants_verso": 0,
   "RF_adaptation": {
-    "R13": "0R 0402",
+    "R13": "0R 0603",
     "connecteur": "J24 Hirose U.FL-R-SMT-1",
     "largeur_principale_mm": 0.35,
     "cible_ohms": 50,
@@ -102,5 +102,6 @@
     "bus": "I2C",
     "adresse_7_bits": "0x29",
     "alimentation": "PWR 3.118 V nominal"
-  }
+  },
+  "passifs_0603": 33
 }

@@ -48,7 +48,7 @@ Le capteur U3 utilise le bus I²C du RAK3172. Voir le [raccordement du capteur](
 ## État actuel
 
 - Schéma : 48 composants ; 0 erreur ERC et 3 avertissements documentés.
-- PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; assemblage au recto, plan GND sur In2.Cu et perçages de vias de 0,3 mm minimum.
+- PCB routé : 40 × 60 mm, quatre couches, 1,6 mm ; assemblage au recto, plans GND sur In1.Cu et In2.Cu et perçages de vias de 0,3 mm minimum.
 - Contrôle PCB et concordance avec le schéma : **0 erreur, 0 avertissement et 0 connexion manquante**.
 - [Vues 3D et STEP](VeillePorte/README.md#vues-et-exports) disponibles ; versions précédentes conservées dans [archives](archives/README.md).
 - Antenne : géométrie réaccordée dans CST à 868 MHz et reportée dans KiCad, zone 36 × 20 mm. S11 simulé −32,3 dB à 868 MHz ; intégration réelle et prototype à valider.
